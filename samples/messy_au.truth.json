@@ -1,0 +1,286 @@
+{
+ "opening_balance": -320.0,
+ "closing_balance": 17.96,
+ "transactions": [
+  {
+   "date": "2026-11-02",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 733256 / INV-PAYMENT BATCH 7731",
+   "debit": 492.09,
+   "credit": 0.0,
+   "balance": -812.09
+  },
+  {
+   "date": "2026-11-04",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 524.86,
+   "credit": 0.0,
+   "balance": -1336.95
+  },
+  {
+   "date": "2026-11-06",
+   "description": "SALARY RUN REF 851984",
+   "debit": 497.95,
+   "credit": 0.0,
+   "balance": -1834.9
+  },
+  {
+   "date": "2026-11-08",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE REF 770111",
+   "debit": 0.0,
+   "credit": 2091.97,
+   "balance": 257.07
+  },
+  {
+   "date": "2026-11-09",
+   "description": "ATM WITHDRAWAL / INV-PAYMENT BATCH 7731",
+   "debit": 573.2,
+   "credit": 0.0,
+   "balance": -316.13
+  },
+  {
+   "date": "2026-11-11",
+   "description": "INTEREST PAID",
+   "debit": 0.0,
+   "credit": 42.79,
+   "balance": -273.34
+  },
+  {
+   "date": "2026-11-12",
+   "description": "REFUND - QANTAS REF 917969",
+   "debit": 0.0,
+   "credit": 2393.96,
+   "balance": 2120.62
+  },
+  {
+   "date": "2026-11-12",
+   "description": "SALARY RUN",
+   "debit": 428.11,
+   "credit": 0.0,
+   "balance": 1692.51
+  },
+  {
+   "date": "2026-11-14",
+   "description": "INTEREST PAID REF 863495 / INV-PAYMENT BATCH 7731",
+   "debit": 0.0,
+   "credit": 1971.33,
+   "balance": 3663.84
+  },
+  {
+   "date": "2026-11-16",
+   "description": "TRANSFER FROM CLIENT ACME PTY REF 242573",
+   "debit": 0.0,
+   "credit": 2197.77,
+   "balance": 5861.61
+  },
+  {
+   "date": "2026-11-18",
+   "description": "ATM WITHDRAWAL",
+   "debit": 235.89,
+   "credit": 0.0,
+   "balance": 5625.72
+  },
+  {
+   "date": "2026-11-19",
+   "description": "BANK FEE MONTHLY REF 467956",
+   "debit": 458.98,
+   "credit": 0.0,
+   "balance": 5166.74
+  },
+  {
+   "date": "2026-11-21",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 130052 / INV-PAYMENT BATCH 7731",
+   "debit": 212.99,
+   "credit": 0.0,
+   "balance": 4953.75
+  },
+  {
+   "date": "2026-11-22",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 442245",
+   "debit": 605.79,
+   "credit": 0.0,
+   "balance": 4347.96
+  },
+  {
+   "date": "2026-11-22",
+   "description": "INTEREST PAID",
+   "debit": 0.0,
+   "credit": 1640.5,
+   "balance": 5988.46
+  },
+  {
+   "date": "2026-11-23",
+   "description": "SALARY RUN REF 769786",
+   "debit": 116.37,
+   "credit": 0.0,
+   "balance": 5872.09
+  },
+  {
+   "date": "2026-11-25",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION REF 258088 / INV-PAYMENT BATCH 7731",
+   "debit": 312.95,
+   "credit": 0.0,
+   "balance": 5559.14
+  },
+  {
+   "date": "2026-11-25",
+   "description": "SALARY RUN REF 224693",
+   "debit": 387.29,
+   "credit": 0.0,
+   "balance": 5171.85
+  },
+  {
+   "date": "2026-11-25",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 853339",
+   "debit": 555.01,
+   "credit": 0.0,
+   "balance": 4616.84
+  },
+  {
+   "date": "2026-11-26",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 2202.86,
+   "balance": 6819.7
+  },
+  {
+   "date": "2026-11-27",
+   "description": "CARD PURCHASE OFFICEWORKS REF 728896 / INV-PAYMENT BATCH 7731",
+   "debit": 282.15,
+   "credit": 0.0,
+   "balance": 6537.55
+  },
+  {
+   "date": "2026-11-27",
+   "description": "ATM WITHDRAWAL REF 376166",
+   "debit": 874.43,
+   "credit": 0.0,
+   "balance": 5663.12
+  },
+  {
+   "date": "2026-11-28",
+   "description": "INTEREST PAID",
+   "debit": 0.0,
+   "credit": 110.88,
+   "balance": 5774.0
+  },
+  {
+   "date": "2026-11-29",
+   "description": "STRIPE PAYOUT",
+   "debit": 0.0,
+   "credit": 2396.86,
+   "balance": 8170.86
+  },
+  {
+   "date": "2026-12-01",
+   "description": "BANK FEE MONTHLY / INV-PAYMENT BATCH 7731",
+   "debit": 417.07,
+   "credit": 0.0,
+   "balance": 7753.79
+  },
+  {
+   "date": "2026-12-01",
+   "description": "ELECTRICITY - ORIGIN ENERGY",
+   "debit": 875.73,
+   "credit": 0.0,
+   "balance": 6878.06
+  },
+  {
+   "date": "2026-12-02",
+   "description": "BANK FEE MONTHLY",
+   "debit": 572.69,
+   "credit": 0.0,
+   "balance": 6305.37
+  },
+  {
+   "date": "2026-12-03",
+   "description": "BANK FEE MONTHLY",
+   "debit": 880.13,
+   "credit": 0.0,
+   "balance": 5425.24
+  },
+  {
+   "date": "2026-12-04",
+   "description": "CARD PURCHASE OFFICEWORKS / INV-PAYMENT BATCH 7731",
+   "debit": 710.61,
+   "credit": 0.0,
+   "balance": 4714.63
+  },
+  {
+   "date": "2026-12-05",
+   "description": "CARD PURCHASE OFFICEWORKS",
+   "debit": 341.98,
+   "credit": 0.0,
+   "balance": 4372.65
+  },
+  {
+   "date": "2026-12-06",
+   "description": "CARD PURCHASE OFFICEWORKS REF 470059",
+   "debit": 572.01,
+   "credit": 0.0,
+   "balance": 3800.64
+  },
+  {
+   "date": "2026-12-07",
+   "description": "ELECTRICITY - ORIGIN ENERGY",
+   "debit": 637.72,
+   "credit": 0.0,
+   "balance": 3162.92
+  },
+  {
+   "date": "2026-12-07",
+   "description": "ELECTRICITY - ORIGIN ENERGY / INV-PAYMENT BATCH 7731",
+   "debit": 59.22,
+   "credit": 0.0,
+   "balance": 3103.7
+  },
+  {
+   "date": "2026-12-08",
+   "description": "SALARY RUN REF 730670",
+   "debit": 567.03,
+   "credit": 0.0,
+   "balance": 2536.67
+  },
+  {
+   "date": "2026-12-09",
+   "description": "TRANSFER FROM CLIENT ACME PTY REF 487085",
+   "debit": 0.0,
+   "credit": 913.07,
+   "balance": 3449.74
+  },
+  {
+   "date": "2026-12-10",
+   "description": "SALARY RUN REF 952551",
+   "debit": 709.64,
+   "credit": 0.0,
+   "balance": 2740.1
+  },
+  {
+   "date": "2026-12-10",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 624299 / INV-PAYMENT BATCH 7731",
+   "debit": 616.94,
+   "credit": 0.0,
+   "balance": 2123.16
+  },
+  {
+   "date": "2026-12-11",
+   "description": "FUEL - SHELL COLES EXPRESS REF 296497",
+   "debit": 724.41,
+   "credit": 0.0,
+   "balance": 1398.75
+  },
+  {
+   "date": "2026-12-13",
+   "description": "FUEL - SHELL COLES EXPRESS REF 437605",
+   "debit": 629.77,
+   "credit": 0.0,
+   "balance": 768.98
+  },
+  {
+   "date": "2026-12-14",
+   "description": "FUEL - SHELL COLES EXPRESS REF 997093",
+   "debit": 751.02,
+   "credit": 0.0,
+   "balance": 17.96
+  }
+ ]
+}
