@@ -1,0 +1,321 @@
+{
+ "opening_balance": 8450.2,
+ "closing_balance": 10061.79,
+ "transactions": [
+  {
+   "date": "2026-10-02",
+   "description": "ELECTRICITY - ORIGIN ENERGY",
+   "debit": 763.45,
+   "credit": 0.0,
+   "balance": 7686.75
+  },
+  {
+   "date": "2026-10-03",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION REF 783244",
+   "debit": 448.41,
+   "credit": 0.0,
+   "balance": 7238.34
+  },
+  {
+   "date": "2026-10-05",
+   "description": "REFUND - QANTAS REF 976363",
+   "debit": 0.0,
+   "credit": 528.84,
+   "balance": 7767.18
+  },
+  {
+   "date": "2026-10-07",
+   "description": "BANK FEE MONTHLY",
+   "debit": 548.66,
+   "credit": 0.0,
+   "balance": 7218.52
+  },
+  {
+   "date": "2026-10-09",
+   "description": "SALARY RUN REF 207192",
+   "debit": 650.78,
+   "credit": 0.0,
+   "balance": 6567.74
+  },
+  {
+   "date": "2026-10-10",
+   "description": "CARD PURCHASE OFFICEWORKS",
+   "debit": 24.98,
+   "credit": 0.0,
+   "balance": 6542.76
+  },
+  {
+   "date": "2026-10-10",
+   "description": "BANK FEE MONTHLY",
+   "debit": 619.4,
+   "credit": 0.0,
+   "balance": 5923.36
+  },
+  {
+   "date": "2026-10-10",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE REF 619896",
+   "debit": 0.0,
+   "credit": 558.12,
+   "balance": 6481.48
+  },
+  {
+   "date": "2026-10-11",
+   "description": "STRIPE PAYOUT REF 581929",
+   "debit": 0.0,
+   "credit": 581.01,
+   "balance": 7062.49
+  },
+  {
+   "date": "2026-10-12",
+   "description": "CARD PURCHASE OFFICEWORKS",
+   "debit": 377.48,
+   "credit": 0.0,
+   "balance": 6685.01
+  },
+  {
+   "date": "2026-10-12",
+   "description": "TRANSFER FROM CLIENT ACME PTY",
+   "debit": 0.0,
+   "credit": 1575.24,
+   "balance": 8260.25
+  },
+  {
+   "date": "2026-10-13",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION",
+   "debit": 670.12,
+   "credit": 0.0,
+   "balance": 7590.13
+  },
+  {
+   "date": "2026-10-15",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 2075.94,
+   "balance": 9666.07
+  },
+  {
+   "date": "2026-10-16",
+   "description": "SALARY RUN",
+   "debit": 530.88,
+   "credit": 0.0,
+   "balance": 9135.19
+  },
+  {
+   "date": "2026-10-18",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 879858",
+   "debit": 768.69,
+   "credit": 0.0,
+   "balance": 8366.5
+  },
+  {
+   "date": "2026-10-20",
+   "description": "BANK FEE MONTHLY REF 837191",
+   "debit": 599.95,
+   "credit": 0.0,
+   "balance": 7766.55
+  },
+  {
+   "date": "2026-10-21",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION",
+   "debit": 397.87,
+   "credit": 0.0,
+   "balance": 7368.68
+  },
+  {
+   "date": "2026-10-22",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE REF 868360",
+   "debit": 0.0,
+   "credit": 2100.68,
+   "balance": 9469.36
+  },
+  {
+   "date": "2026-10-22",
+   "description": "AMAZON MARKETPLACE",
+   "debit": 43.92,
+   "credit": 0.0,
+   "balance": 9425.44
+  },
+  {
+   "date": "2026-10-24",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 157.46,
+   "credit": 0.0,
+   "balance": 9267.98
+  },
+  {
+   "date": "2026-10-24",
+   "description": "REFUND - QANTAS",
+   "debit": 0.0,
+   "credit": 502.79,
+   "balance": 9770.77
+  },
+  {
+   "date": "2026-10-25",
+   "description": "BANK FEE MONTHLY",
+   "debit": 464.83,
+   "credit": 0.0,
+   "balance": 9305.94
+  },
+  {
+   "date": "2026-10-26",
+   "description": "AMAZON MARKETPLACE",
+   "debit": 819.23,
+   "credit": 0.0,
+   "balance": 8486.71
+  },
+  {
+   "date": "2026-10-26",
+   "description": "BANK FEE MONTHLY",
+   "debit": 706.37,
+   "credit": 0.0,
+   "balance": 7780.34
+  },
+  {
+   "date": "2026-10-27",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE REF 158849",
+   "debit": 0.0,
+   "credit": 1944.61,
+   "balance": 9724.95
+  },
+  {
+   "date": "2026-10-29",
+   "description": "STRIPE PAYOUT REF 629237",
+   "debit": 0.0,
+   "credit": 1427.15,
+   "balance": 11152.1
+  },
+  {
+   "date": "2026-10-31",
+   "description": "AMAZON MARKETPLACE REF 101661",
+   "debit": 732.95,
+   "credit": 0.0,
+   "balance": 10419.15
+  },
+  {
+   "date": "2026-11-01",
+   "description": "AMAZON MARKETPLACE",
+   "debit": 541.87,
+   "credit": 0.0,
+   "balance": 9877.28
+  },
+  {
+   "date": "2026-11-02",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 1463.23,
+   "balance": 11340.51
+  },
+  {
+   "date": "2026-11-03",
+   "description": "CARD PURCHASE OFFICEWORKS",
+   "debit": 758.36,
+   "credit": 0.0,
+   "balance": 10582.15
+  },
+  {
+   "date": "2026-11-03",
+   "description": "CARD PURCHASE OFFICEWORKS",
+   "debit": 410.43,
+   "credit": 0.0,
+   "balance": 10171.72
+  },
+  {
+   "date": "2026-11-04",
+   "description": "ATM WITHDRAWAL",
+   "debit": 245.43,
+   "credit": 0.0,
+   "balance": 9926.29
+  },
+  {
+   "date": "2026-11-05",
+   "description": "STRIPE PAYOUT REF 367613",
+   "debit": 0.0,
+   "credit": 729.26,
+   "balance": 10655.55
+  },
+  {
+   "date": "2026-11-06",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 249.26,
+   "credit": 0.0,
+   "balance": 10406.29
+  },
+  {
+   "date": "2026-11-08",
+   "description": "INTEREST PAID REF 124782",
+   "debit": 0.0,
+   "credit": 808.39,
+   "balance": 11214.68
+  },
+  {
+   "date": "2026-11-09",
+   "description": "BANK FEE MONTHLY",
+   "debit": 312.29,
+   "credit": 0.0,
+   "balance": 10902.39
+  },
+  {
+   "date": "2026-11-10",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION",
+   "debit": 231.85,
+   "credit": 0.0,
+   "balance": 10670.54
+  },
+  {
+   "date": "2026-11-11",
+   "description": "ELECTRICITY - ORIGIN ENERGY",
+   "debit": 391.33,
+   "credit": 0.0,
+   "balance": 10279.21
+  },
+  {
+   "date": "2026-11-12",
+   "description": "CARD PURCHASE OFFICEWORKS REF 268010",
+   "debit": 360.6,
+   "credit": 0.0,
+   "balance": 9918.61
+  },
+  {
+   "date": "2026-11-14",
+   "description": "INTEREST PAID REF 972672",
+   "debit": 0.0,
+   "credit": 1268.24,
+   "balance": 11186.85
+  },
+  {
+   "date": "2026-11-15",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 719.04,
+   "credit": 0.0,
+   "balance": 10467.81
+  },
+  {
+   "date": "2026-11-16",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE REF 703818",
+   "debit": 0.0,
+   "credit": 1623.02,
+   "balance": 12090.83
+  },
+  {
+   "date": "2026-11-17",
+   "description": "FUEL - SHELL COLES EXPRESS REF 413111",
+   "debit": 569.7,
+   "credit": 0.0,
+   "balance": 11521.13
+  },
+  {
+   "date": "2026-11-18",
+   "description": "ATM WITHDRAWAL REF 180159",
+   "debit": 788.6,
+   "credit": 0.0,
+   "balance": 10732.53
+  },
+  {
+   "date": "2026-11-19",
+   "description": "SALARY RUN REF 364616",
+   "debit": 670.74,
+   "credit": 0.0,
+   "balance": 10061.79
+  }
+ ]
+}

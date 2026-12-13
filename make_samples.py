@@ -5,6 +5,7 @@ Three layouts, to mimic the variety a bookkeeper sees:
   1. clean_us.pdf    - one Debit and one Credit column, running balance, 2 pages
   2. signed_uk.pdf   - a single signed Amount column (negative = money out), DD/MM/YYYY dates
   3. messy_au.pdf    - multi-line descriptions, a page break mid-month, "CR"/"DR" suffixes
+  4. long_us.pdf     - 520 rows over ~12 pages (too long for a single model call)
 """
 import json
 import random
@@ -48,10 +49,10 @@ def header(c, bank, holder, period, y=800):
     return y - 55
 
 
-def clean_us(path, truth):
-    t = make_txns(1, 45, date(2026, 10, 1), 8450.20)
+def clean_us(path, truth, n=45, seed=1, period="Oct 1 - Oct 31, 2026"):
+    t = make_txns(seed, n, date(2026, 10, 1), 8450.20)
     c = canvas.Canvas(str(path), pagesize=A4)
-    y = header(c, "First Prairie Community Bank", "Redwood Dental Studio LLC", "Oct 1 - Oct 31, 2026")
+    y = header(c, "First Prairie Community Bank", "Redwood Dental Studio LLC", period)
     c.drawString(40, y, "Opening balance: $8,450.20"); y -= 20
     cols = [(40, "Date"), (110, "Description"), (370, "Debit"), (440, "Credit"), (510, "Balance")]
 
@@ -63,7 +64,7 @@ def clean_us(path, truth):
     y = heads(y)
     for r in t:
         if y < 60:
-            c.showPage(); y = heads(800)
+            c.drawString(40, 40, f"Page {c.getPageNumber()} - continued"); c.showPage(); y = heads(800)
         dt = date.fromisoformat(r["date"]).strftime("%m/%d/%Y")
         c.drawString(40, y, dt); c.drawString(110, y, r["description"][:42])
         if r["debit"]: c.drawRightString(410, y, f"{r['debit']:,.2f}")
@@ -72,6 +73,11 @@ def clean_us(path, truth):
     c.drawString(40, y - 10, f"Closing balance: ${t[-1]['balance']:,.2f}")
     c.save()
     truth.update(opening_balance=8450.20, closing_balance=t[-1]["balance"], transactions=t)
+
+
+def long_us(path, truth):
+    """A busy client: 520 rows over ~12 pages, more than one model call can return."""
+    clean_us(path, truth, n=520, seed=4, period="Oct 1, 2026 - Jul 31, 2027")
 
 
 def signed_uk(path, truth):
@@ -131,7 +137,7 @@ def messy_au(path, truth):
 
 if __name__ == "__main__":
     OUT.mkdir(exist_ok=True)
-    for name, fn in [("clean_us", clean_us), ("signed_uk", signed_uk), ("messy_au", messy_au)]:
+    for name, fn in [("clean_us", clean_us), ("signed_uk", signed_uk), ("messy_au", messy_au), ("long_us", long_us)]:
         truth = {}
         fn(OUT / f"{name}.pdf", truth)
         (OUT / f"{name}.truth.json").write_text(json.dumps(truth, indent=1))

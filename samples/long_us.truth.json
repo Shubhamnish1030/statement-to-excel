@@ -1,0 +1,3646 @@
+{
+ "opening_balance": 8450.2,
+ "closing_balance": 144252.56,
+ "transactions": [
+  {
+   "date": "2026-10-02",
+   "description": "SALARY RUN REF 262500",
+   "debit": 97.33,
+   "credit": 0.0,
+   "balance": 8352.87
+  },
+  {
+   "date": "2026-10-02",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION",
+   "debit": 22.74,
+   "credit": 0.0,
+   "balance": 8330.13
+  },
+  {
+   "date": "2026-10-03",
+   "description": "REFUND - QANTAS REF 645615",
+   "debit": 0.0,
+   "credit": 2475.11,
+   "balance": 10805.24
+  },
+  {
+   "date": "2026-10-04",
+   "description": "SALARY RUN",
+   "debit": 702.87,
+   "credit": 0.0,
+   "balance": 10102.37
+  },
+  {
+   "date": "2026-10-05",
+   "description": "ATM WITHDRAWAL REF 771810",
+   "debit": 848.95,
+   "credit": 0.0,
+   "balance": 9253.42
+  },
+  {
+   "date": "2026-10-06",
+   "description": "REFUND - QANTAS REF 403710",
+   "debit": 0.0,
+   "credit": 683.01,
+   "balance": 9936.43
+  },
+  {
+   "date": "2026-10-07",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION REF 506776",
+   "debit": 761.09,
+   "credit": 0.0,
+   "balance": 9175.34
+  },
+  {
+   "date": "2026-10-08",
+   "description": "TRANSFER FROM CLIENT ACME PTY REF 957612",
+   "debit": 0.0,
+   "credit": 622.07,
+   "balance": 9797.41
+  },
+  {
+   "date": "2026-10-09",
+   "description": "CARD PURCHASE OFFICEWORKS",
+   "debit": 818.44,
+   "credit": 0.0,
+   "balance": 8978.97
+  },
+  {
+   "date": "2026-10-10",
+   "description": "REFUND - QANTAS REF 728005",
+   "debit": 0.0,
+   "credit": 1273.39,
+   "balance": 10252.36
+  },
+  {
+   "date": "2026-10-11",
+   "description": "BANK FEE MONTHLY REF 372268",
+   "debit": 408.98,
+   "credit": 0.0,
+   "balance": 9843.38
+  },
+  {
+   "date": "2026-10-11",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION",
+   "debit": 46.46,
+   "credit": 0.0,
+   "balance": 9796.92
+  },
+  {
+   "date": "2026-10-12",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE REF 459497",
+   "debit": 0.0,
+   "credit": 1338.88,
+   "balance": 11135.8
+  },
+  {
+   "date": "2026-10-13",
+   "description": "FUEL - SHELL COLES EXPRESS REF 312515",
+   "debit": 180.04,
+   "credit": 0.0,
+   "balance": 10955.76
+  },
+  {
+   "date": "2026-10-15",
+   "description": "SALARY RUN REF 717368",
+   "debit": 169.41,
+   "credit": 0.0,
+   "balance": 10786.35
+  },
+  {
+   "date": "2026-10-16",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 504.88,
+   "credit": 0.0,
+   "balance": 10281.47
+  },
+  {
+   "date": "2026-10-16",
+   "description": "CARD PURCHASE OFFICEWORKS REF 710481",
+   "debit": 638.81,
+   "credit": 0.0,
+   "balance": 9642.66
+  },
+  {
+   "date": "2026-10-17",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION REF 581316",
+   "debit": 301.3,
+   "credit": 0.0,
+   "balance": 9341.36
+  },
+  {
+   "date": "2026-10-17",
+   "description": "CARD PURCHASE OFFICEWORKS REF 399563",
+   "debit": 324.59,
+   "credit": 0.0,
+   "balance": 9016.77
+  },
+  {
+   "date": "2026-10-18",
+   "description": "CARD PURCHASE OFFICEWORKS REF 260337",
+   "debit": 293.92,
+   "credit": 0.0,
+   "balance": 8722.85
+  },
+  {
+   "date": "2026-10-20",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 747736",
+   "debit": 613.64,
+   "credit": 0.0,
+   "balance": 8109.21
+  },
+  {
+   "date": "2026-10-21",
+   "description": "AMAZON MARKETPLACE REF 727897",
+   "debit": 266.34,
+   "credit": 0.0,
+   "balance": 7842.87
+  },
+  {
+   "date": "2026-10-22",
+   "description": "STRIPE PAYOUT REF 576876",
+   "debit": 0.0,
+   "credit": 1434.86,
+   "balance": 9277.73
+  },
+  {
+   "date": "2026-10-23",
+   "description": "STRIPE PAYOUT REF 404437",
+   "debit": 0.0,
+   "credit": 1960.45,
+   "balance": 11238.18
+  },
+  {
+   "date": "2026-10-23",
+   "description": "AMAZON MARKETPLACE REF 318016",
+   "debit": 883.67,
+   "credit": 0.0,
+   "balance": 10354.51
+  },
+  {
+   "date": "2026-10-23",
+   "description": "CARD PURCHASE OFFICEWORKS",
+   "debit": 60.68,
+   "credit": 0.0,
+   "balance": 10293.83
+  },
+  {
+   "date": "2026-10-24",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 361156",
+   "debit": 41.6,
+   "credit": 0.0,
+   "balance": 10252.23
+  },
+  {
+   "date": "2026-10-25",
+   "description": "CARD PURCHASE OFFICEWORKS",
+   "debit": 114.43,
+   "credit": 0.0,
+   "balance": 10137.8
+  },
+  {
+   "date": "2026-10-27",
+   "description": "FUEL - SHELL COLES EXPRESS REF 353610",
+   "debit": 888.95,
+   "credit": 0.0,
+   "balance": 9248.85
+  },
+  {
+   "date": "2026-10-29",
+   "description": "BANK FEE MONTHLY REF 565045",
+   "debit": 445.29,
+   "credit": 0.0,
+   "balance": 8803.56
+  },
+  {
+   "date": "2026-10-30",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 800.92,
+   "credit": 0.0,
+   "balance": 8002.64
+  },
+  {
+   "date": "2026-11-01",
+   "description": "ATM WITHDRAWAL REF 354163",
+   "debit": 33.33,
+   "credit": 0.0,
+   "balance": 7969.31
+  },
+  {
+   "date": "2026-11-02",
+   "description": "REFUND - QANTAS",
+   "debit": 0.0,
+   "credit": 582.51,
+   "balance": 8551.82
+  },
+  {
+   "date": "2026-11-03",
+   "description": "STRIPE PAYOUT",
+   "debit": 0.0,
+   "credit": 132.93,
+   "balance": 8684.75
+  },
+  {
+   "date": "2026-11-03",
+   "description": "ELECTRICITY - ORIGIN ENERGY",
+   "debit": 365.65,
+   "credit": 0.0,
+   "balance": 8319.1
+  },
+  {
+   "date": "2026-11-03",
+   "description": "AMAZON MARKETPLACE REF 700105",
+   "debit": 351.79,
+   "credit": 0.0,
+   "balance": 7967.31
+  },
+  {
+   "date": "2026-11-04",
+   "description": "STRIPE PAYOUT REF 773703",
+   "debit": 0.0,
+   "credit": 744.03,
+   "balance": 8711.34
+  },
+  {
+   "date": "2026-11-05",
+   "description": "BANK FEE MONTHLY",
+   "debit": 477.58,
+   "credit": 0.0,
+   "balance": 8233.76
+  },
+  {
+   "date": "2026-11-06",
+   "description": "STRIPE PAYOUT",
+   "debit": 0.0,
+   "credit": 2307.39,
+   "balance": 10541.15
+  },
+  {
+   "date": "2026-11-06",
+   "description": "SALARY RUN",
+   "debit": 865.79,
+   "credit": 0.0,
+   "balance": 9675.36
+  },
+  {
+   "date": "2026-11-06",
+   "description": "BANK FEE MONTHLY REF 382529",
+   "debit": 809.58,
+   "credit": 0.0,
+   "balance": 8865.78
+  },
+  {
+   "date": "2026-11-06",
+   "description": "TRANSFER FROM CLIENT ACME PTY REF 595120",
+   "debit": 0.0,
+   "credit": 1721.19,
+   "balance": 10586.97
+  },
+  {
+   "date": "2026-11-08",
+   "description": "BANK FEE MONTHLY REF 264356",
+   "debit": 200.59,
+   "credit": 0.0,
+   "balance": 10386.38
+  },
+  {
+   "date": "2026-11-08",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 949212",
+   "debit": 789.4,
+   "credit": 0.0,
+   "balance": 9596.98
+  },
+  {
+   "date": "2026-11-10",
+   "description": "ATM WITHDRAWAL",
+   "debit": 497.79,
+   "credit": 0.0,
+   "balance": 9099.19
+  },
+  {
+   "date": "2026-11-11",
+   "description": "TRANSFER FROM CLIENT ACME PTY REF 689689",
+   "debit": 0.0,
+   "credit": 1680.35,
+   "balance": 10779.54
+  },
+  {
+   "date": "2026-11-13",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE REF 829208",
+   "debit": 0.0,
+   "credit": 1101.91,
+   "balance": 11881.45
+  },
+  {
+   "date": "2026-11-13",
+   "description": "AMAZON MARKETPLACE REF 911716",
+   "debit": 506.92,
+   "credit": 0.0,
+   "balance": 11374.53
+  },
+  {
+   "date": "2026-11-14",
+   "description": "CARD PURCHASE OFFICEWORKS",
+   "debit": 329.5,
+   "credit": 0.0,
+   "balance": 11045.03
+  },
+  {
+   "date": "2026-11-14",
+   "description": "SALARY RUN",
+   "debit": 754.73,
+   "credit": 0.0,
+   "balance": 10290.3
+  },
+  {
+   "date": "2026-11-14",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE REF 426284",
+   "debit": 0.0,
+   "credit": 1137.16,
+   "balance": 11427.46
+  },
+  {
+   "date": "2026-11-16",
+   "description": "ATM WITHDRAWAL",
+   "debit": 684.05,
+   "credit": 0.0,
+   "balance": 10743.41
+  },
+  {
+   "date": "2026-11-18",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION",
+   "debit": 74.09,
+   "credit": 0.0,
+   "balance": 10669.32
+  },
+  {
+   "date": "2026-11-19",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE REF 845783",
+   "debit": 0.0,
+   "credit": 2498.97,
+   "balance": 13168.29
+  },
+  {
+   "date": "2026-11-21",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION",
+   "debit": 567.59,
+   "credit": 0.0,
+   "balance": 12600.7
+  },
+  {
+   "date": "2026-11-22",
+   "description": "AMAZON MARKETPLACE",
+   "debit": 383.11,
+   "credit": 0.0,
+   "balance": 12217.59
+  },
+  {
+   "date": "2026-11-23",
+   "description": "STRIPE PAYOUT REF 256559",
+   "debit": 0.0,
+   "credit": 2186.35,
+   "balance": 14403.94
+  },
+  {
+   "date": "2026-11-24",
+   "description": "AMAZON MARKETPLACE REF 105116",
+   "debit": 774.54,
+   "credit": 0.0,
+   "balance": 13629.4
+  },
+  {
+   "date": "2026-11-25",
+   "description": "CARD PURCHASE OFFICEWORKS REF 216222",
+   "debit": 585.05,
+   "credit": 0.0,
+   "balance": 13044.35
+  },
+  {
+   "date": "2026-11-27",
+   "description": "REFUND - QANTAS REF 179360",
+   "debit": 0.0,
+   "credit": 1790.39,
+   "balance": 14834.74
+  },
+  {
+   "date": "2026-11-28",
+   "description": "BANK FEE MONTHLY REF 903911",
+   "debit": 763.58,
+   "credit": 0.0,
+   "balance": 14071.16
+  },
+  {
+   "date": "2026-11-29",
+   "description": "FUEL - SHELL COLES EXPRESS REF 428490",
+   "debit": 6.51,
+   "credit": 0.0,
+   "balance": 14064.65
+  },
+  {
+   "date": "2026-12-01",
+   "description": "REFUND - QANTAS REF 631272",
+   "debit": 0.0,
+   "credit": 2278.96,
+   "balance": 16343.61
+  },
+  {
+   "date": "2026-12-03",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 363922",
+   "debit": 557.63,
+   "credit": 0.0,
+   "balance": 15785.98
+  },
+  {
+   "date": "2026-12-04",
+   "description": "FUEL - SHELL COLES EXPRESS REF 735039",
+   "debit": 309.34,
+   "credit": 0.0,
+   "balance": 15476.64
+  },
+  {
+   "date": "2026-12-05",
+   "description": "FUEL - SHELL COLES EXPRESS REF 490057",
+   "debit": 729.07,
+   "credit": 0.0,
+   "balance": 14747.57
+  },
+  {
+   "date": "2026-12-06",
+   "description": "ELECTRICITY - ORIGIN ENERGY",
+   "debit": 715.54,
+   "credit": 0.0,
+   "balance": 14032.03
+  },
+  {
+   "date": "2026-12-06",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION",
+   "debit": 365.28,
+   "credit": 0.0,
+   "balance": 13666.75
+  },
+  {
+   "date": "2026-12-07",
+   "description": "STRIPE PAYOUT REF 415181",
+   "debit": 0.0,
+   "credit": 1637.36,
+   "balance": 15304.11
+  },
+  {
+   "date": "2026-12-07",
+   "description": "ELECTRICITY - ORIGIN ENERGY",
+   "debit": 22.99,
+   "credit": 0.0,
+   "balance": 15281.12
+  },
+  {
+   "date": "2026-12-07",
+   "description": "REFUND - QANTAS",
+   "debit": 0.0,
+   "credit": 900.75,
+   "balance": 16181.87
+  },
+  {
+   "date": "2026-12-07",
+   "description": "TRANSFER FROM CLIENT ACME PTY",
+   "debit": 0.0,
+   "credit": 460.09,
+   "balance": 16641.96
+  },
+  {
+   "date": "2026-12-07",
+   "description": "REFUND - QANTAS",
+   "debit": 0.0,
+   "credit": 2314.64,
+   "balance": 18956.6
+  },
+  {
+   "date": "2026-12-08",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 433.82,
+   "credit": 0.0,
+   "balance": 18522.78
+  },
+  {
+   "date": "2026-12-09",
+   "description": "ELECTRICITY - ORIGIN ENERGY",
+   "debit": 709.08,
+   "credit": 0.0,
+   "balance": 17813.7
+  },
+  {
+   "date": "2026-12-11",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 331860",
+   "debit": 217.5,
+   "credit": 0.0,
+   "balance": 17596.2
+  },
+  {
+   "date": "2026-12-12",
+   "description": "STRIPE PAYOUT REF 757244",
+   "debit": 0.0,
+   "credit": 579.77,
+   "balance": 18175.97
+  },
+  {
+   "date": "2026-12-14",
+   "description": "REFUND - QANTAS REF 957201",
+   "debit": 0.0,
+   "credit": 1003.54,
+   "balance": 19179.51
+  },
+  {
+   "date": "2026-12-15",
+   "description": "SALARY RUN",
+   "debit": 397.27,
+   "credit": 0.0,
+   "balance": 18782.24
+  },
+  {
+   "date": "2026-12-16",
+   "description": "TRANSFER FROM CLIENT ACME PTY REF 688392",
+   "debit": 0.0,
+   "credit": 2243.96,
+   "balance": 21026.2
+  },
+  {
+   "date": "2026-12-17",
+   "description": "BANK FEE MONTHLY",
+   "debit": 856.2,
+   "credit": 0.0,
+   "balance": 20170.0
+  },
+  {
+   "date": "2026-12-18",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 173.95,
+   "balance": 20343.95
+  },
+  {
+   "date": "2026-12-19",
+   "description": "ELECTRICITY - ORIGIN ENERGY",
+   "debit": 717.63,
+   "credit": 0.0,
+   "balance": 19626.32
+  },
+  {
+   "date": "2026-12-20",
+   "description": "AMAZON MARKETPLACE",
+   "debit": 203.83,
+   "credit": 0.0,
+   "balance": 19422.49
+  },
+  {
+   "date": "2026-12-20",
+   "description": "TRANSFER FROM CLIENT ACME PTY REF 239085",
+   "debit": 0.0,
+   "credit": 2310.38,
+   "balance": 21732.87
+  },
+  {
+   "date": "2026-12-20",
+   "description": "TRANSFER FROM CLIENT ACME PTY",
+   "debit": 0.0,
+   "credit": 997.78,
+   "balance": 22730.65
+  },
+  {
+   "date": "2026-12-21",
+   "description": "CARD PURCHASE OFFICEWORKS REF 201462",
+   "debit": 474.31,
+   "credit": 0.0,
+   "balance": 22256.34
+  },
+  {
+   "date": "2026-12-22",
+   "description": "CARD PURCHASE OFFICEWORKS REF 383774",
+   "debit": 854.57,
+   "credit": 0.0,
+   "balance": 21401.77
+  },
+  {
+   "date": "2026-12-22",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 263.71,
+   "credit": 0.0,
+   "balance": 21138.06
+  },
+  {
+   "date": "2026-12-23",
+   "description": "INTEREST PAID REF 236308",
+   "debit": 0.0,
+   "credit": 377.25,
+   "balance": 21515.31
+  },
+  {
+   "date": "2026-12-23",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE REF 679185",
+   "debit": 0.0,
+   "credit": 913.95,
+   "balance": 22429.26
+  },
+  {
+   "date": "2026-12-24",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE REF 412599",
+   "debit": 0.0,
+   "credit": 1032.74,
+   "balance": 23462.0
+  },
+  {
+   "date": "2026-12-26",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE REF 368509",
+   "debit": 0.0,
+   "credit": 174.16,
+   "balance": 23636.16
+  },
+  {
+   "date": "2026-12-28",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 1706.94,
+   "balance": 25343.1
+  },
+  {
+   "date": "2026-12-29",
+   "description": "TRANSFER FROM CLIENT ACME PTY REF 129414",
+   "debit": 0.0,
+   "credit": 970.08,
+   "balance": 26313.18
+  },
+  {
+   "date": "2026-12-30",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 22.0,
+   "credit": 0.0,
+   "balance": 26291.18
+  },
+  {
+   "date": "2026-12-31",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION",
+   "debit": 145.22,
+   "credit": 0.0,
+   "balance": 26145.96
+  },
+  {
+   "date": "2026-12-31",
+   "description": "ATM WITHDRAWAL REF 853446",
+   "debit": 211.99,
+   "credit": 0.0,
+   "balance": 25933.97
+  },
+  {
+   "date": "2027-01-01",
+   "description": "AMAZON MARKETPLACE",
+   "debit": 896.81,
+   "credit": 0.0,
+   "balance": 25037.16
+  },
+  {
+   "date": "2027-01-03",
+   "description": "STRIPE PAYOUT",
+   "debit": 0.0,
+   "credit": 2119.53,
+   "balance": 27156.69
+  },
+  {
+   "date": "2027-01-04",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION",
+   "debit": 430.04,
+   "credit": 0.0,
+   "balance": 26726.65
+  },
+  {
+   "date": "2027-01-05",
+   "description": "SALARY RUN",
+   "debit": 837.76,
+   "credit": 0.0,
+   "balance": 25888.89
+  },
+  {
+   "date": "2027-01-07",
+   "description": "ELECTRICITY - ORIGIN ENERGY",
+   "debit": 665.58,
+   "credit": 0.0,
+   "balance": 25223.31
+  },
+  {
+   "date": "2027-01-08",
+   "description": "SALARY RUN",
+   "debit": 523.18,
+   "credit": 0.0,
+   "balance": 24700.13
+  },
+  {
+   "date": "2027-01-09",
+   "description": "REFUND - QANTAS",
+   "debit": 0.0,
+   "credit": 2239.64,
+   "balance": 26939.77
+  },
+  {
+   "date": "2027-01-10",
+   "description": "REFUND - QANTAS",
+   "debit": 0.0,
+   "credit": 2086.26,
+   "balance": 29026.03
+  },
+  {
+   "date": "2027-01-11",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION",
+   "debit": 594.21,
+   "credit": 0.0,
+   "balance": 28431.82
+  },
+  {
+   "date": "2027-01-12",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 1192.99,
+   "balance": 29624.81
+  },
+  {
+   "date": "2027-01-12",
+   "description": "TRANSFER FROM CLIENT ACME PTY REF 672148",
+   "debit": 0.0,
+   "credit": 1785.21,
+   "balance": 31410.02
+  },
+  {
+   "date": "2027-01-13",
+   "description": "CARD PURCHASE OFFICEWORKS REF 919553",
+   "debit": 184.76,
+   "credit": 0.0,
+   "balance": 31225.26
+  },
+  {
+   "date": "2027-01-14",
+   "description": "INTEREST PAID",
+   "debit": 0.0,
+   "credit": 774.84,
+   "balance": 32000.1
+  },
+  {
+   "date": "2027-01-14",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION",
+   "debit": 760.25,
+   "credit": 0.0,
+   "balance": 31239.85
+  },
+  {
+   "date": "2027-01-14",
+   "description": "INTEREST PAID REF 831571",
+   "debit": 0.0,
+   "credit": 2433.73,
+   "balance": 33673.58
+  },
+  {
+   "date": "2027-01-15",
+   "description": "ATM WITHDRAWAL",
+   "debit": 327.05,
+   "credit": 0.0,
+   "balance": 33346.53
+  },
+  {
+   "date": "2027-01-16",
+   "description": "SALARY RUN",
+   "debit": 772.83,
+   "credit": 0.0,
+   "balance": 32573.7
+  },
+  {
+   "date": "2027-01-18",
+   "description": "CARD PURCHASE OFFICEWORKS REF 167025",
+   "debit": 159.71,
+   "credit": 0.0,
+   "balance": 32413.99
+  },
+  {
+   "date": "2027-01-19",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 1728.38,
+   "balance": 34142.37
+  },
+  {
+   "date": "2027-01-21",
+   "description": "STRIPE PAYOUT REF 558453",
+   "debit": 0.0,
+   "credit": 441.3,
+   "balance": 34583.67
+  },
+  {
+   "date": "2027-01-22",
+   "description": "STRIPE PAYOUT REF 758002",
+   "debit": 0.0,
+   "credit": 1890.68,
+   "balance": 36474.35
+  },
+  {
+   "date": "2027-01-24",
+   "description": "STRIPE PAYOUT REF 393226",
+   "debit": 0.0,
+   "credit": 1876.96,
+   "balance": 38351.31
+  },
+  {
+   "date": "2027-01-24",
+   "description": "CARD PURCHASE OFFICEWORKS",
+   "debit": 365.72,
+   "credit": 0.0,
+   "balance": 37985.59
+  },
+  {
+   "date": "2027-01-25",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 920243",
+   "debit": 683.66,
+   "credit": 0.0,
+   "balance": 37301.93
+  },
+  {
+   "date": "2027-01-26",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 365919",
+   "debit": 87.46,
+   "credit": 0.0,
+   "balance": 37214.47
+  },
+  {
+   "date": "2027-01-27",
+   "description": "FUEL - SHELL COLES EXPRESS REF 457037",
+   "debit": 451.82,
+   "credit": 0.0,
+   "balance": 36762.65
+  },
+  {
+   "date": "2027-01-27",
+   "description": "AMAZON MARKETPLACE REF 198054",
+   "debit": 515.22,
+   "credit": 0.0,
+   "balance": 36247.43
+  },
+  {
+   "date": "2027-01-28",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE REF 431454",
+   "debit": 0.0,
+   "credit": 2108.9,
+   "balance": 38356.33
+  },
+  {
+   "date": "2027-01-29",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 882514",
+   "debit": 525.82,
+   "credit": 0.0,
+   "balance": 37830.51
+  },
+  {
+   "date": "2027-01-29",
+   "description": "FUEL - SHELL COLES EXPRESS REF 853173",
+   "debit": 762.88,
+   "credit": 0.0,
+   "balance": 37067.63
+  },
+  {
+   "date": "2027-01-29",
+   "description": "REFUND - QANTAS REF 316172",
+   "debit": 0.0,
+   "credit": 1917.83,
+   "balance": 38985.46
+  },
+  {
+   "date": "2027-01-30",
+   "description": "CARD PURCHASE OFFICEWORKS",
+   "debit": 536.33,
+   "credit": 0.0,
+   "balance": 38449.13
+  },
+  {
+   "date": "2027-01-31",
+   "description": "TRANSFER FROM CLIENT ACME PTY REF 156046",
+   "debit": 0.0,
+   "credit": 433.83,
+   "balance": 38882.96
+  },
+  {
+   "date": "2027-02-01",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 846.04,
+   "credit": 0.0,
+   "balance": 38036.92
+  },
+  {
+   "date": "2027-02-02",
+   "description": "INTEREST PAID",
+   "debit": 0.0,
+   "credit": 2303.21,
+   "balance": 40340.13
+  },
+  {
+   "date": "2027-02-04",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION",
+   "debit": 762.94,
+   "credit": 0.0,
+   "balance": 39577.19
+  },
+  {
+   "date": "2027-02-06",
+   "description": "AMAZON MARKETPLACE REF 439435",
+   "debit": 543.23,
+   "credit": 0.0,
+   "balance": 39033.96
+  },
+  {
+   "date": "2027-02-07",
+   "description": "BANK FEE MONTHLY",
+   "debit": 670.62,
+   "credit": 0.0,
+   "balance": 38363.34
+  },
+  {
+   "date": "2027-02-07",
+   "description": "TRANSFER FROM CLIENT ACME PTY REF 349847",
+   "debit": 0.0,
+   "credit": 386.52,
+   "balance": 38749.86
+  },
+  {
+   "date": "2027-02-08",
+   "description": "ELECTRICITY - ORIGIN ENERGY",
+   "debit": 779.4,
+   "credit": 0.0,
+   "balance": 37970.46
+  },
+  {
+   "date": "2027-02-09",
+   "description": "BANK FEE MONTHLY",
+   "debit": 330.49,
+   "credit": 0.0,
+   "balance": 37639.97
+  },
+  {
+   "date": "2027-02-10",
+   "description": "ATM WITHDRAWAL REF 660464",
+   "debit": 896.41,
+   "credit": 0.0,
+   "balance": 36743.56
+  },
+  {
+   "date": "2027-02-11",
+   "description": "CARD PURCHASE OFFICEWORKS REF 965508",
+   "debit": 29.12,
+   "credit": 0.0,
+   "balance": 36714.44
+  },
+  {
+   "date": "2027-02-12",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE REF 421108",
+   "debit": 0.0,
+   "credit": 1245.84,
+   "balance": 37960.28
+  },
+  {
+   "date": "2027-02-14",
+   "description": "TRANSFER FROM CLIENT ACME PTY REF 586274",
+   "debit": 0.0,
+   "credit": 353.27,
+   "balance": 38313.55
+  },
+  {
+   "date": "2027-02-15",
+   "description": "STRIPE PAYOUT",
+   "debit": 0.0,
+   "credit": 19.6,
+   "balance": 38333.15
+  },
+  {
+   "date": "2027-02-17",
+   "description": "CARD PURCHASE OFFICEWORKS",
+   "debit": 670.27,
+   "credit": 0.0,
+   "balance": 37662.88
+  },
+  {
+   "date": "2027-02-19",
+   "description": "ATM WITHDRAWAL REF 685412",
+   "debit": 107.84,
+   "credit": 0.0,
+   "balance": 37555.04
+  },
+  {
+   "date": "2027-02-19",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION",
+   "debit": 436.07,
+   "credit": 0.0,
+   "balance": 37118.97
+  },
+  {
+   "date": "2027-02-19",
+   "description": "TRANSFER FROM CLIENT ACME PTY REF 448828",
+   "debit": 0.0,
+   "credit": 2088.45,
+   "balance": 39207.42
+  },
+  {
+   "date": "2027-02-19",
+   "description": "INTEREST PAID REF 342593",
+   "debit": 0.0,
+   "credit": 1654.16,
+   "balance": 40861.58
+  },
+  {
+   "date": "2027-02-20",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 399430",
+   "debit": 43.2,
+   "credit": 0.0,
+   "balance": 40818.38
+  },
+  {
+   "date": "2027-02-21",
+   "description": "BANK FEE MONTHLY",
+   "debit": 667.26,
+   "credit": 0.0,
+   "balance": 40151.12
+  },
+  {
+   "date": "2027-02-22",
+   "description": "TRANSFER FROM CLIENT ACME PTY",
+   "debit": 0.0,
+   "credit": 1826.24,
+   "balance": 41977.36
+  },
+  {
+   "date": "2027-02-23",
+   "description": "SALARY RUN",
+   "debit": 539.16,
+   "credit": 0.0,
+   "balance": 41438.2
+  },
+  {
+   "date": "2027-02-23",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 384.56,
+   "balance": 41822.76
+  },
+  {
+   "date": "2027-02-24",
+   "description": "AMAZON MARKETPLACE REF 758139",
+   "debit": 426.7,
+   "credit": 0.0,
+   "balance": 41396.06
+  },
+  {
+   "date": "2027-02-25",
+   "description": "TRANSFER FROM CLIENT ACME PTY",
+   "debit": 0.0,
+   "credit": 362.44,
+   "balance": 41758.5
+  },
+  {
+   "date": "2027-02-25",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 2051.0,
+   "balance": 43809.5
+  },
+  {
+   "date": "2027-02-25",
+   "description": "INTEREST PAID",
+   "debit": 0.0,
+   "credit": 2354.55,
+   "balance": 46164.05
+  },
+  {
+   "date": "2027-02-26",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 444.17,
+   "balance": 46608.22
+  },
+  {
+   "date": "2027-02-27",
+   "description": "AMAZON MARKETPLACE REF 773827",
+   "debit": 794.8,
+   "credit": 0.0,
+   "balance": 45813.42
+  },
+  {
+   "date": "2027-03-01",
+   "description": "REFUND - QANTAS",
+   "debit": 0.0,
+   "credit": 709.83,
+   "balance": 46523.25
+  },
+  {
+   "date": "2027-03-01",
+   "description": "TRANSFER FROM CLIENT ACME PTY REF 102783",
+   "debit": 0.0,
+   "credit": 723.17,
+   "balance": 47246.42
+  },
+  {
+   "date": "2027-03-02",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 1510.54,
+   "balance": 48756.96
+  },
+  {
+   "date": "2027-03-03",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION",
+   "debit": 184.18,
+   "credit": 0.0,
+   "balance": 48572.78
+  },
+  {
+   "date": "2027-03-05",
+   "description": "REFUND - QANTAS REF 986801",
+   "debit": 0.0,
+   "credit": 2282.57,
+   "balance": 50855.35
+  },
+  {
+   "date": "2027-03-06",
+   "description": "TRANSFER FROM CLIENT ACME PTY",
+   "debit": 0.0,
+   "credit": 508.86,
+   "balance": 51364.21
+  },
+  {
+   "date": "2027-03-06",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION REF 405594",
+   "debit": 14.48,
+   "credit": 0.0,
+   "balance": 51349.73
+  },
+  {
+   "date": "2027-03-08",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION",
+   "debit": 87.77,
+   "credit": 0.0,
+   "balance": 51261.96
+  },
+  {
+   "date": "2027-03-09",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 184.04,
+   "credit": 0.0,
+   "balance": 51077.92
+  },
+  {
+   "date": "2027-03-09",
+   "description": "INTEREST PAID REF 242077",
+   "debit": 0.0,
+   "credit": 160.14,
+   "balance": 51238.06
+  },
+  {
+   "date": "2027-03-09",
+   "description": "REFUND - QANTAS",
+   "debit": 0.0,
+   "credit": 1295.21,
+   "balance": 52533.27
+  },
+  {
+   "date": "2027-03-10",
+   "description": "TRANSFER FROM CLIENT ACME PTY REF 772300",
+   "debit": 0.0,
+   "credit": 1470.18,
+   "balance": 54003.45
+  },
+  {
+   "date": "2027-03-10",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 904954",
+   "debit": 859.91,
+   "credit": 0.0,
+   "balance": 53143.54
+  },
+  {
+   "date": "2027-03-11",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 1611.17,
+   "balance": 54754.71
+  },
+  {
+   "date": "2027-03-12",
+   "description": "REFUND - QANTAS REF 579204",
+   "debit": 0.0,
+   "credit": 385.76,
+   "balance": 55140.47
+  },
+  {
+   "date": "2027-03-13",
+   "description": "ELECTRICITY - ORIGIN ENERGY",
+   "debit": 409.94,
+   "credit": 0.0,
+   "balance": 54730.53
+  },
+  {
+   "date": "2027-03-13",
+   "description": "ELECTRICITY - ORIGIN ENERGY",
+   "debit": 504.38,
+   "credit": 0.0,
+   "balance": 54226.15
+  },
+  {
+   "date": "2027-03-14",
+   "description": "ELECTRICITY - ORIGIN ENERGY",
+   "debit": 617.03,
+   "credit": 0.0,
+   "balance": 53609.12
+  },
+  {
+   "date": "2027-03-16",
+   "description": "STRIPE PAYOUT REF 414735",
+   "debit": 0.0,
+   "credit": 409.07,
+   "balance": 54018.19
+  },
+  {
+   "date": "2027-03-17",
+   "description": "INTEREST PAID REF 406247",
+   "debit": 0.0,
+   "credit": 526.66,
+   "balance": 54544.85
+  },
+  {
+   "date": "2027-03-18",
+   "description": "STRIPE PAYOUT REF 201937",
+   "debit": 0.0,
+   "credit": 2151.65,
+   "balance": 56696.5
+  },
+  {
+   "date": "2027-03-19",
+   "description": "REFUND - QANTAS",
+   "debit": 0.0,
+   "credit": 2243.67,
+   "balance": 58940.17
+  },
+  {
+   "date": "2027-03-20",
+   "description": "TRANSFER FROM CLIENT ACME PTY",
+   "debit": 0.0,
+   "credit": 1105.95,
+   "balance": 60046.12
+  },
+  {
+   "date": "2027-03-21",
+   "description": "CARD PURCHASE OFFICEWORKS REF 102743",
+   "debit": 471.39,
+   "credit": 0.0,
+   "balance": 59574.73
+  },
+  {
+   "date": "2027-03-22",
+   "description": "ATM WITHDRAWAL REF 775968",
+   "debit": 826.06,
+   "credit": 0.0,
+   "balance": 58748.67
+  },
+  {
+   "date": "2027-03-24",
+   "description": "BANK FEE MONTHLY REF 867737",
+   "debit": 221.41,
+   "credit": 0.0,
+   "balance": 58527.26
+  },
+  {
+   "date": "2027-03-26",
+   "description": "SALARY RUN REF 145762",
+   "debit": 459.48,
+   "credit": 0.0,
+   "balance": 58067.78
+  },
+  {
+   "date": "2027-03-26",
+   "description": "TRANSFER FROM CLIENT ACME PTY REF 271898",
+   "debit": 0.0,
+   "credit": 143.22,
+   "balance": 58211.0
+  },
+  {
+   "date": "2027-03-28",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 664.86,
+   "credit": 0.0,
+   "balance": 57546.14
+  },
+  {
+   "date": "2027-03-29",
+   "description": "STRIPE PAYOUT",
+   "debit": 0.0,
+   "credit": 1273.46,
+   "balance": 58819.6
+  },
+  {
+   "date": "2027-03-30",
+   "description": "CARD PURCHASE OFFICEWORKS REF 496934",
+   "debit": 315.04,
+   "credit": 0.0,
+   "balance": 58504.56
+  },
+  {
+   "date": "2027-03-31",
+   "description": "AMAZON MARKETPLACE",
+   "debit": 319.94,
+   "credit": 0.0,
+   "balance": 58184.62
+  },
+  {
+   "date": "2027-03-31",
+   "description": "BANK FEE MONTHLY REF 650473",
+   "debit": 146.12,
+   "credit": 0.0,
+   "balance": 58038.5
+  },
+  {
+   "date": "2027-04-01",
+   "description": "REFUND - QANTAS REF 232329",
+   "debit": 0.0,
+   "credit": 73.09,
+   "balance": 58111.59
+  },
+  {
+   "date": "2027-04-02",
+   "description": "AMAZON MARKETPLACE REF 526855",
+   "debit": 396.84,
+   "credit": 0.0,
+   "balance": 57714.75
+  },
+  {
+   "date": "2027-04-03",
+   "description": "BANK FEE MONTHLY",
+   "debit": 604.22,
+   "credit": 0.0,
+   "balance": 57110.53
+  },
+  {
+   "date": "2027-04-05",
+   "description": "INTEREST PAID",
+   "debit": 0.0,
+   "credit": 261.77,
+   "balance": 57372.3
+  },
+  {
+   "date": "2027-04-07",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 2077.81,
+   "balance": 59450.11
+  },
+  {
+   "date": "2027-04-09",
+   "description": "INTEREST PAID REF 996862",
+   "debit": 0.0,
+   "credit": 923.41,
+   "balance": 60373.52
+  },
+  {
+   "date": "2027-04-10",
+   "description": "BANK FEE MONTHLY REF 137264",
+   "debit": 259.78,
+   "credit": 0.0,
+   "balance": 60113.74
+  },
+  {
+   "date": "2027-04-11",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 643123",
+   "debit": 170.17,
+   "credit": 0.0,
+   "balance": 59943.57
+  },
+  {
+   "date": "2027-04-12",
+   "description": "BANK FEE MONTHLY",
+   "debit": 398.48,
+   "credit": 0.0,
+   "balance": 59545.09
+  },
+  {
+   "date": "2027-04-12",
+   "description": "AMAZON MARKETPLACE REF 833088",
+   "debit": 779.72,
+   "credit": 0.0,
+   "balance": 58765.37
+  },
+  {
+   "date": "2027-04-14",
+   "description": "REFUND - QANTAS",
+   "debit": 0.0,
+   "credit": 897.3,
+   "balance": 59662.67
+  },
+  {
+   "date": "2027-04-15",
+   "description": "ATM WITHDRAWAL REF 377980",
+   "debit": 131.28,
+   "credit": 0.0,
+   "balance": 59531.39
+  },
+  {
+   "date": "2027-04-17",
+   "description": "REFUND - QANTAS REF 613933",
+   "debit": 0.0,
+   "credit": 1501.35,
+   "balance": 61032.74
+  },
+  {
+   "date": "2027-04-19",
+   "description": "INTEREST PAID",
+   "debit": 0.0,
+   "credit": 1195.59,
+   "balance": 62228.33
+  },
+  {
+   "date": "2027-04-19",
+   "description": "INTEREST PAID REF 720757",
+   "debit": 0.0,
+   "credit": 1994.19,
+   "balance": 64222.52
+  },
+  {
+   "date": "2027-04-20",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 484.72,
+   "credit": 0.0,
+   "balance": 63737.8
+  },
+  {
+   "date": "2027-04-22",
+   "description": "FUEL - SHELL COLES EXPRESS REF 147105",
+   "debit": 783.53,
+   "credit": 0.0,
+   "balance": 62954.27
+  },
+  {
+   "date": "2027-04-22",
+   "description": "ATM WITHDRAWAL REF 956790",
+   "debit": 695.33,
+   "credit": 0.0,
+   "balance": 62258.94
+  },
+  {
+   "date": "2027-04-23",
+   "description": "AMAZON MARKETPLACE REF 159189",
+   "debit": 519.05,
+   "credit": 0.0,
+   "balance": 61739.89
+  },
+  {
+   "date": "2027-04-23",
+   "description": "CARD PURCHASE OFFICEWORKS",
+   "debit": 399.71,
+   "credit": 0.0,
+   "balance": 61340.18
+  },
+  {
+   "date": "2027-04-24",
+   "description": "ATM WITHDRAWAL",
+   "debit": 428.42,
+   "credit": 0.0,
+   "balance": 60911.76
+  },
+  {
+   "date": "2027-04-25",
+   "description": "TRANSFER FROM CLIENT ACME PTY",
+   "debit": 0.0,
+   "credit": 494.69,
+   "balance": 61406.45
+  },
+  {
+   "date": "2027-04-26",
+   "description": "ATM WITHDRAWAL",
+   "debit": 859.87,
+   "credit": 0.0,
+   "balance": 60546.58
+  },
+  {
+   "date": "2027-04-27",
+   "description": "STRIPE PAYOUT REF 238132",
+   "debit": 0.0,
+   "credit": 666.82,
+   "balance": 61213.4
+  },
+  {
+   "date": "2027-04-28",
+   "description": "FUEL - SHELL COLES EXPRESS REF 363445",
+   "debit": 573.32,
+   "credit": 0.0,
+   "balance": 60640.08
+  },
+  {
+   "date": "2027-04-29",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION",
+   "debit": 56.51,
+   "credit": 0.0,
+   "balance": 60583.57
+  },
+  {
+   "date": "2027-04-29",
+   "description": "REFUND - QANTAS REF 360120",
+   "debit": 0.0,
+   "credit": 964.71,
+   "balance": 61548.28
+  },
+  {
+   "date": "2027-04-29",
+   "description": "AMAZON MARKETPLACE REF 991786",
+   "debit": 661.27,
+   "credit": 0.0,
+   "balance": 60887.01
+  },
+  {
+   "date": "2027-04-29",
+   "description": "TRANSFER FROM CLIENT ACME PTY",
+   "debit": 0.0,
+   "credit": 1815.07,
+   "balance": 62702.08
+  },
+  {
+   "date": "2027-05-01",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 2047.79,
+   "balance": 64749.87
+  },
+  {
+   "date": "2027-05-01",
+   "description": "TRANSFER FROM CLIENT ACME PTY REF 577874",
+   "debit": 0.0,
+   "credit": 365.04,
+   "balance": 65114.91
+  },
+  {
+   "date": "2027-05-03",
+   "description": "AMAZON MARKETPLACE",
+   "debit": 332.96,
+   "credit": 0.0,
+   "balance": 64781.95
+  },
+  {
+   "date": "2027-05-04",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 228.77,
+   "credit": 0.0,
+   "balance": 64553.18
+  },
+  {
+   "date": "2027-05-05",
+   "description": "BANK FEE MONTHLY REF 834833",
+   "debit": 622.16,
+   "credit": 0.0,
+   "balance": 63931.02
+  },
+  {
+   "date": "2027-05-06",
+   "description": "REFUND - QANTAS",
+   "debit": 0.0,
+   "credit": 2317.15,
+   "balance": 66248.17
+  },
+  {
+   "date": "2027-05-07",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 1947.76,
+   "balance": 68195.93
+  },
+  {
+   "date": "2027-05-08",
+   "description": "INTEREST PAID",
+   "debit": 0.0,
+   "credit": 1939.06,
+   "balance": 70134.99
+  },
+  {
+   "date": "2027-05-09",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 169.57,
+   "credit": 0.0,
+   "balance": 69965.42
+  },
+  {
+   "date": "2027-05-09",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 1859.03,
+   "balance": 71824.45
+  },
+  {
+   "date": "2027-05-09",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION",
+   "debit": 457.36,
+   "credit": 0.0,
+   "balance": 71367.09
+  },
+  {
+   "date": "2027-05-09",
+   "description": "SALARY RUN REF 897588",
+   "debit": 241.82,
+   "credit": 0.0,
+   "balance": 71125.27
+  },
+  {
+   "date": "2027-05-10",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION",
+   "debit": 731.28,
+   "credit": 0.0,
+   "balance": 70393.99
+  },
+  {
+   "date": "2027-05-11",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE REF 518354",
+   "debit": 0.0,
+   "credit": 2278.39,
+   "balance": 72672.38
+  },
+  {
+   "date": "2027-05-12",
+   "description": "ELECTRICITY - ORIGIN ENERGY",
+   "debit": 728.77,
+   "credit": 0.0,
+   "balance": 71943.61
+  },
+  {
+   "date": "2027-05-13",
+   "description": "INTEREST PAID",
+   "debit": 0.0,
+   "credit": 1871.68,
+   "balance": 73815.29
+  },
+  {
+   "date": "2027-05-15",
+   "description": "ATM WITHDRAWAL",
+   "debit": 152.62,
+   "credit": 0.0,
+   "balance": 73662.67
+  },
+  {
+   "date": "2027-05-16",
+   "description": "INTEREST PAID REF 864214",
+   "debit": 0.0,
+   "credit": 84.57,
+   "balance": 73747.24
+  },
+  {
+   "date": "2027-05-18",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 810.13,
+   "balance": 74557.37
+  },
+  {
+   "date": "2027-05-19",
+   "description": "ELECTRICITY - ORIGIN ENERGY",
+   "debit": 464.75,
+   "credit": 0.0,
+   "balance": 74092.62
+  },
+  {
+   "date": "2027-05-21",
+   "description": "STRIPE PAYOUT",
+   "debit": 0.0,
+   "credit": 823.18,
+   "balance": 74915.8
+  },
+  {
+   "date": "2027-05-21",
+   "description": "REFUND - QANTAS REF 261091",
+   "debit": 0.0,
+   "credit": 1151.36,
+   "balance": 76067.16
+  },
+  {
+   "date": "2027-05-21",
+   "description": "INTEREST PAID",
+   "debit": 0.0,
+   "credit": 1645.33,
+   "balance": 77712.49
+  },
+  {
+   "date": "2027-05-23",
+   "description": "INTEREST PAID REF 492968",
+   "debit": 0.0,
+   "credit": 2412.42,
+   "balance": 80124.91
+  },
+  {
+   "date": "2027-05-23",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 501650",
+   "debit": 275.61,
+   "credit": 0.0,
+   "balance": 79849.3
+  },
+  {
+   "date": "2027-05-24",
+   "description": "FUEL - SHELL COLES EXPRESS REF 435294",
+   "debit": 348.62,
+   "credit": 0.0,
+   "balance": 79500.68
+  },
+  {
+   "date": "2027-05-25",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 221.87,
+   "credit": 0.0,
+   "balance": 79278.81
+  },
+  {
+   "date": "2027-05-26",
+   "description": "AMAZON MARKETPLACE REF 506497",
+   "debit": 644.86,
+   "credit": 0.0,
+   "balance": 78633.95
+  },
+  {
+   "date": "2027-05-27",
+   "description": "STRIPE PAYOUT",
+   "debit": 0.0,
+   "credit": 1093.23,
+   "balance": 79727.18
+  },
+  {
+   "date": "2027-05-27",
+   "description": "INTEREST PAID REF 678675",
+   "debit": 0.0,
+   "credit": 1683.99,
+   "balance": 81411.17
+  },
+  {
+   "date": "2027-05-28",
+   "description": "INTEREST PAID REF 617272",
+   "debit": 0.0,
+   "credit": 2061.74,
+   "balance": 83472.91
+  },
+  {
+   "date": "2027-05-29",
+   "description": "SALARY RUN",
+   "debit": 685.01,
+   "credit": 0.0,
+   "balance": 82787.9
+  },
+  {
+   "date": "2027-05-29",
+   "description": "TRANSFER FROM CLIENT ACME PTY",
+   "debit": 0.0,
+   "credit": 939.18,
+   "balance": 83727.08
+  },
+  {
+   "date": "2027-05-31",
+   "description": "BANK FEE MONTHLY REF 559535",
+   "debit": 721.77,
+   "credit": 0.0,
+   "balance": 83005.31
+  },
+  {
+   "date": "2027-06-01",
+   "description": "BANK FEE MONTHLY REF 235126",
+   "debit": 521.01,
+   "credit": 0.0,
+   "balance": 82484.3
+  },
+  {
+   "date": "2027-06-02",
+   "description": "AMAZON MARKETPLACE REF 277214",
+   "debit": 369.3,
+   "credit": 0.0,
+   "balance": 82115.0
+  },
+  {
+   "date": "2027-06-04",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 908.9,
+   "balance": 83023.9
+  },
+  {
+   "date": "2027-06-04",
+   "description": "REFUND - QANTAS REF 753590",
+   "debit": 0.0,
+   "credit": 1917.55,
+   "balance": 84941.45
+  },
+  {
+   "date": "2027-06-05",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION",
+   "debit": 446.37,
+   "credit": 0.0,
+   "balance": 84495.08
+  },
+  {
+   "date": "2027-06-05",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 642.36,
+   "credit": 0.0,
+   "balance": 83852.72
+  },
+  {
+   "date": "2027-06-06",
+   "description": "REFUND - QANTAS REF 623597",
+   "debit": 0.0,
+   "credit": 11.79,
+   "balance": 83864.51
+  },
+  {
+   "date": "2027-06-07",
+   "description": "CARD PURCHASE OFFICEWORKS",
+   "debit": 102.74,
+   "credit": 0.0,
+   "balance": 83761.77
+  },
+  {
+   "date": "2027-06-08",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 1131.95,
+   "balance": 84893.72
+  },
+  {
+   "date": "2027-06-08",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 295.72,
+   "credit": 0.0,
+   "balance": 84598.0
+  },
+  {
+   "date": "2027-06-10",
+   "description": "TRANSFER FROM CLIENT ACME PTY",
+   "debit": 0.0,
+   "credit": 2210.3,
+   "balance": 86808.3
+  },
+  {
+   "date": "2027-06-11",
+   "description": "SALARY RUN REF 698564",
+   "debit": 238.38,
+   "credit": 0.0,
+   "balance": 86569.92
+  },
+  {
+   "date": "2027-06-12",
+   "description": "BANK FEE MONTHLY",
+   "debit": 771.65,
+   "credit": 0.0,
+   "balance": 85798.27
+  },
+  {
+   "date": "2027-06-13",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 730148",
+   "debit": 97.46,
+   "credit": 0.0,
+   "balance": 85700.81
+  },
+  {
+   "date": "2027-06-14",
+   "description": "BANK FEE MONTHLY REF 508485",
+   "debit": 808.68,
+   "credit": 0.0,
+   "balance": 84892.13
+  },
+  {
+   "date": "2027-06-16",
+   "description": "REFUND - QANTAS",
+   "debit": 0.0,
+   "credit": 1172.1,
+   "balance": 86064.23
+  },
+  {
+   "date": "2027-06-17",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 766.81,
+   "credit": 0.0,
+   "balance": 85297.42
+  },
+  {
+   "date": "2027-06-18",
+   "description": "STRIPE PAYOUT",
+   "debit": 0.0,
+   "credit": 2188.22,
+   "balance": 87485.64
+  },
+  {
+   "date": "2027-06-18",
+   "description": "AMAZON MARKETPLACE",
+   "debit": 619.45,
+   "credit": 0.0,
+   "balance": 86866.19
+  },
+  {
+   "date": "2027-06-19",
+   "description": "SALARY RUN",
+   "debit": 897.06,
+   "credit": 0.0,
+   "balance": 85969.13
+  },
+  {
+   "date": "2027-06-21",
+   "description": "SALARY RUN",
+   "debit": 481.3,
+   "credit": 0.0,
+   "balance": 85487.83
+  },
+  {
+   "date": "2027-06-22",
+   "description": "CARD PURCHASE OFFICEWORKS",
+   "debit": 296.92,
+   "credit": 0.0,
+   "balance": 85190.91
+  },
+  {
+   "date": "2027-06-23",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE REF 330921",
+   "debit": 0.0,
+   "credit": 2119.1,
+   "balance": 87310.01
+  },
+  {
+   "date": "2027-06-24",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 370682",
+   "debit": 334.23,
+   "credit": 0.0,
+   "balance": 86975.78
+  },
+  {
+   "date": "2027-06-26",
+   "description": "AMAZON MARKETPLACE REF 278246",
+   "debit": 263.31,
+   "credit": 0.0,
+   "balance": 86712.47
+  },
+  {
+   "date": "2027-06-28",
+   "description": "ATM WITHDRAWAL",
+   "debit": 774.69,
+   "credit": 0.0,
+   "balance": 85937.78
+  },
+  {
+   "date": "2027-06-29",
+   "description": "INTEREST PAID",
+   "debit": 0.0,
+   "credit": 351.48,
+   "balance": 86289.26
+  },
+  {
+   "date": "2027-07-01",
+   "description": "ATM WITHDRAWAL REF 618955",
+   "debit": 185.57,
+   "credit": 0.0,
+   "balance": 86103.69
+  },
+  {
+   "date": "2027-07-02",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION",
+   "debit": 234.1,
+   "credit": 0.0,
+   "balance": 85869.59
+  },
+  {
+   "date": "2027-07-03",
+   "description": "STRIPE PAYOUT REF 246723",
+   "debit": 0.0,
+   "credit": 997.44,
+   "balance": 86867.03
+  },
+  {
+   "date": "2027-07-03",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 269935",
+   "debit": 461.3,
+   "credit": 0.0,
+   "balance": 86405.73
+  },
+  {
+   "date": "2027-07-04",
+   "description": "INTEREST PAID REF 684016",
+   "debit": 0.0,
+   "credit": 911.46,
+   "balance": 87317.19
+  },
+  {
+   "date": "2027-07-04",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 2301.94,
+   "balance": 89619.13
+  },
+  {
+   "date": "2027-07-06",
+   "description": "TRANSFER FROM CLIENT ACME PTY",
+   "debit": 0.0,
+   "credit": 318.03,
+   "balance": 89937.16
+  },
+  {
+   "date": "2027-07-08",
+   "description": "REFUND - QANTAS",
+   "debit": 0.0,
+   "credit": 334.78,
+   "balance": 90271.94
+  },
+  {
+   "date": "2027-07-09",
+   "description": "AMAZON MARKETPLACE",
+   "debit": 571.13,
+   "credit": 0.0,
+   "balance": 89700.81
+  },
+  {
+   "date": "2027-07-10",
+   "description": "TRANSFER FROM CLIENT ACME PTY",
+   "debit": 0.0,
+   "credit": 569.28,
+   "balance": 90270.09
+  },
+  {
+   "date": "2027-07-12",
+   "description": "ATM WITHDRAWAL REF 131573",
+   "debit": 571.82,
+   "credit": 0.0,
+   "balance": 89698.27
+  },
+  {
+   "date": "2027-07-13",
+   "description": "TRANSFER FROM CLIENT ACME PTY",
+   "debit": 0.0,
+   "credit": 2308.84,
+   "balance": 92007.11
+  },
+  {
+   "date": "2027-07-14",
+   "description": "TRANSFER FROM CLIENT ACME PTY REF 430303",
+   "debit": 0.0,
+   "credit": 1263.24,
+   "balance": 93270.35
+  },
+  {
+   "date": "2027-07-16",
+   "description": "INTEREST PAID",
+   "debit": 0.0,
+   "credit": 2060.33,
+   "balance": 95330.68
+  },
+  {
+   "date": "2027-07-16",
+   "description": "STRIPE PAYOUT REF 559981",
+   "debit": 0.0,
+   "credit": 1278.69,
+   "balance": 96609.37
+  },
+  {
+   "date": "2027-07-16",
+   "description": "INTEREST PAID",
+   "debit": 0.0,
+   "credit": 724.51,
+   "balance": 97333.88
+  },
+  {
+   "date": "2027-07-17",
+   "description": "ELECTRICITY - ORIGIN ENERGY",
+   "debit": 67.61,
+   "credit": 0.0,
+   "balance": 97266.27
+  },
+  {
+   "date": "2027-07-18",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION",
+   "debit": 31.92,
+   "credit": 0.0,
+   "balance": 97234.35
+  },
+  {
+   "date": "2027-07-18",
+   "description": "TRANSFER FROM CLIENT ACME PTY",
+   "debit": 0.0,
+   "credit": 1441.53,
+   "balance": 98675.88
+  },
+  {
+   "date": "2027-07-19",
+   "description": "CARD PURCHASE OFFICEWORKS REF 772427",
+   "debit": 616.22,
+   "credit": 0.0,
+   "balance": 98059.66
+  },
+  {
+   "date": "2027-07-20",
+   "description": "AMAZON MARKETPLACE",
+   "debit": 428.49,
+   "credit": 0.0,
+   "balance": 97631.17
+  },
+  {
+   "date": "2027-07-20",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE REF 365300",
+   "debit": 0.0,
+   "credit": 791.38,
+   "balance": 98422.55
+  },
+  {
+   "date": "2027-07-21",
+   "description": "CARD PURCHASE OFFICEWORKS",
+   "debit": 473.15,
+   "credit": 0.0,
+   "balance": 97949.4
+  },
+  {
+   "date": "2027-07-23",
+   "description": "FUEL - SHELL COLES EXPRESS REF 649818",
+   "debit": 236.11,
+   "credit": 0.0,
+   "balance": 97713.29
+  },
+  {
+   "date": "2027-07-24",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION",
+   "debit": 636.2,
+   "credit": 0.0,
+   "balance": 97077.09
+  },
+  {
+   "date": "2027-07-24",
+   "description": "INTEREST PAID",
+   "debit": 0.0,
+   "credit": 1349.53,
+   "balance": 98426.62
+  },
+  {
+   "date": "2027-07-26",
+   "description": "REFUND - QANTAS REF 589653",
+   "debit": 0.0,
+   "credit": 1676.6,
+   "balance": 100103.22
+  },
+  {
+   "date": "2027-07-28",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 2154.67,
+   "balance": 102257.89
+  },
+  {
+   "date": "2027-07-29",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 791596",
+   "debit": 43.46,
+   "credit": 0.0,
+   "balance": 102214.43
+  },
+  {
+   "date": "2027-07-30",
+   "description": "BANK FEE MONTHLY",
+   "debit": 522.74,
+   "credit": 0.0,
+   "balance": 101691.69
+  },
+  {
+   "date": "2027-07-31",
+   "description": "AMAZON MARKETPLACE REF 538730",
+   "debit": 643.11,
+   "credit": 0.0,
+   "balance": 101048.58
+  },
+  {
+   "date": "2027-08-01",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE REF 323596",
+   "debit": 0.0,
+   "credit": 1052.85,
+   "balance": 102101.43
+  },
+  {
+   "date": "2027-08-03",
+   "description": "SALARY RUN",
+   "debit": 636.85,
+   "credit": 0.0,
+   "balance": 101464.58
+  },
+  {
+   "date": "2027-08-05",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION REF 856082",
+   "debit": 166.19,
+   "credit": 0.0,
+   "balance": 101298.39
+  },
+  {
+   "date": "2027-08-05",
+   "description": "INTEREST PAID REF 697847",
+   "debit": 0.0,
+   "credit": 1203.4,
+   "balance": 102501.79
+  },
+  {
+   "date": "2027-08-05",
+   "description": "ATM WITHDRAWAL",
+   "debit": 865.57,
+   "credit": 0.0,
+   "balance": 101636.22
+  },
+  {
+   "date": "2027-08-06",
+   "description": "INTEREST PAID REF 379666",
+   "debit": 0.0,
+   "credit": 1986.75,
+   "balance": 103622.97
+  },
+  {
+   "date": "2027-08-07",
+   "description": "REFUND - QANTAS REF 184364",
+   "debit": 0.0,
+   "credit": 1765.06,
+   "balance": 105388.03
+  },
+  {
+   "date": "2027-08-07",
+   "description": "BANK FEE MONTHLY REF 400483",
+   "debit": 356.59,
+   "credit": 0.0,
+   "balance": 105031.44
+  },
+  {
+   "date": "2027-08-09",
+   "description": "ATM WITHDRAWAL REF 758795",
+   "debit": 68.0,
+   "credit": 0.0,
+   "balance": 104963.44
+  },
+  {
+   "date": "2027-08-11",
+   "description": "INTEREST PAID REF 472907",
+   "debit": 0.0,
+   "credit": 2248.99,
+   "balance": 107212.43
+  },
+  {
+   "date": "2027-08-12",
+   "description": "SALARY RUN REF 866806",
+   "debit": 174.38,
+   "credit": 0.0,
+   "balance": 107038.05
+  },
+  {
+   "date": "2027-08-13",
+   "description": "AMAZON MARKETPLACE REF 486189",
+   "debit": 293.4,
+   "credit": 0.0,
+   "balance": 106744.65
+  },
+  {
+   "date": "2027-08-15",
+   "description": "ATM WITHDRAWAL REF 598886",
+   "debit": 729.12,
+   "credit": 0.0,
+   "balance": 106015.53
+  },
+  {
+   "date": "2027-08-15",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 383.24,
+   "balance": 106398.77
+  },
+  {
+   "date": "2027-08-15",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 912664",
+   "debit": 567.84,
+   "credit": 0.0,
+   "balance": 105830.93
+  },
+  {
+   "date": "2027-08-17",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 1464.94,
+   "balance": 107295.87
+  },
+  {
+   "date": "2027-08-18",
+   "description": "ATM WITHDRAWAL",
+   "debit": 686.25,
+   "credit": 0.0,
+   "balance": 106609.62
+  },
+  {
+   "date": "2027-08-18",
+   "description": "ATM WITHDRAWAL REF 276207",
+   "debit": 386.44,
+   "credit": 0.0,
+   "balance": 106223.18
+  },
+  {
+   "date": "2027-08-18",
+   "description": "AMAZON MARKETPLACE REF 133218",
+   "debit": 718.21,
+   "credit": 0.0,
+   "balance": 105504.97
+  },
+  {
+   "date": "2027-08-19",
+   "description": "REFUND - QANTAS REF 782621",
+   "debit": 0.0,
+   "credit": 1277.18,
+   "balance": 106782.15
+  },
+  {
+   "date": "2027-08-21",
+   "description": "SALARY RUN REF 497507",
+   "debit": 861.34,
+   "credit": 0.0,
+   "balance": 105920.81
+  },
+  {
+   "date": "2027-08-22",
+   "description": "BANK FEE MONTHLY REF 264782",
+   "debit": 273.61,
+   "credit": 0.0,
+   "balance": 105647.2
+  },
+  {
+   "date": "2027-08-23",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION REF 200602",
+   "debit": 780.1,
+   "credit": 0.0,
+   "balance": 104867.1
+  },
+  {
+   "date": "2027-08-24",
+   "description": "BANK FEE MONTHLY",
+   "debit": 355.78,
+   "credit": 0.0,
+   "balance": 104511.32
+  },
+  {
+   "date": "2027-08-25",
+   "description": "TRANSFER FROM CLIENT ACME PTY REF 369147",
+   "debit": 0.0,
+   "credit": 793.8,
+   "balance": 105305.12
+  },
+  {
+   "date": "2027-08-25",
+   "description": "SALARY RUN REF 638016",
+   "debit": 413.92,
+   "credit": 0.0,
+   "balance": 104891.2
+  },
+  {
+   "date": "2027-08-26",
+   "description": "INTEREST PAID",
+   "debit": 0.0,
+   "credit": 2399.7,
+   "balance": 107290.9
+  },
+  {
+   "date": "2027-08-27",
+   "description": "FUEL - SHELL COLES EXPRESS REF 557478",
+   "debit": 393.14,
+   "credit": 0.0,
+   "balance": 106897.76
+  },
+  {
+   "date": "2027-08-29",
+   "description": "INTEREST PAID",
+   "debit": 0.0,
+   "credit": 1491.66,
+   "balance": 108389.42
+  },
+  {
+   "date": "2027-08-29",
+   "description": "REFUND - QANTAS REF 617065",
+   "debit": 0.0,
+   "credit": 2430.87,
+   "balance": 110820.29
+  },
+  {
+   "date": "2027-08-30",
+   "description": "STRIPE PAYOUT",
+   "debit": 0.0,
+   "credit": 2132.04,
+   "balance": 112952.33
+  },
+  {
+   "date": "2027-09-01",
+   "description": "ATM WITHDRAWAL REF 319255",
+   "debit": 264.12,
+   "credit": 0.0,
+   "balance": 112688.21
+  },
+  {
+   "date": "2027-09-02",
+   "description": "BANK FEE MONTHLY REF 967655",
+   "debit": 73.19,
+   "credit": 0.0,
+   "balance": 112615.02
+  },
+  {
+   "date": "2027-09-03",
+   "description": "INTEREST PAID REF 736198",
+   "debit": 0.0,
+   "credit": 671.19,
+   "balance": 113286.21
+  },
+  {
+   "date": "2027-09-05",
+   "description": "INTEREST PAID REF 781616",
+   "debit": 0.0,
+   "credit": 1197.89,
+   "balance": 114484.1
+  },
+  {
+   "date": "2027-09-05",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION REF 924970",
+   "debit": 109.71,
+   "credit": 0.0,
+   "balance": 114374.39
+  },
+  {
+   "date": "2027-09-07",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION REF 994594",
+   "debit": 596.71,
+   "credit": 0.0,
+   "balance": 113777.68
+  },
+  {
+   "date": "2027-09-08",
+   "description": "BANK FEE MONTHLY",
+   "debit": 94.25,
+   "credit": 0.0,
+   "balance": 113683.43
+  },
+  {
+   "date": "2027-09-09",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 837.31,
+   "credit": 0.0,
+   "balance": 112846.12
+  },
+  {
+   "date": "2027-09-11",
+   "description": "CARD PURCHASE OFFICEWORKS",
+   "debit": 508.55,
+   "credit": 0.0,
+   "balance": 112337.57
+  },
+  {
+   "date": "2027-09-13",
+   "description": "ATM WITHDRAWAL",
+   "debit": 443.75,
+   "credit": 0.0,
+   "balance": 111893.82
+  },
+  {
+   "date": "2027-09-15",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 795.76,
+   "credit": 0.0,
+   "balance": 111098.06
+  },
+  {
+   "date": "2027-09-16",
+   "description": "REFUND - QANTAS",
+   "debit": 0.0,
+   "credit": 635.55,
+   "balance": 111733.61
+  },
+  {
+   "date": "2027-09-18",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 168857",
+   "debit": 159.36,
+   "credit": 0.0,
+   "balance": 111574.25
+  },
+  {
+   "date": "2027-09-19",
+   "description": "ATM WITHDRAWAL",
+   "debit": 704.51,
+   "credit": 0.0,
+   "balance": 110869.74
+  },
+  {
+   "date": "2027-09-20",
+   "description": "BANK FEE MONTHLY",
+   "debit": 865.62,
+   "credit": 0.0,
+   "balance": 110004.12
+  },
+  {
+   "date": "2027-09-21",
+   "description": "AMAZON MARKETPLACE",
+   "debit": 401.92,
+   "credit": 0.0,
+   "balance": 109602.2
+  },
+  {
+   "date": "2027-09-23",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE REF 613610",
+   "debit": 0.0,
+   "credit": 745.07,
+   "balance": 110347.27
+  },
+  {
+   "date": "2027-09-25",
+   "description": "TRANSFER FROM CLIENT ACME PTY REF 513081",
+   "debit": 0.0,
+   "credit": 1744.12,
+   "balance": 112091.39
+  },
+  {
+   "date": "2027-09-26",
+   "description": "BANK FEE MONTHLY REF 971303",
+   "debit": 678.68,
+   "credit": 0.0,
+   "balance": 111412.71
+  },
+  {
+   "date": "2027-09-27",
+   "description": "REFUND - QANTAS REF 769352",
+   "debit": 0.0,
+   "credit": 253.25,
+   "balance": 111665.96
+  },
+  {
+   "date": "2027-09-27",
+   "description": "CARD PURCHASE OFFICEWORKS",
+   "debit": 714.78,
+   "credit": 0.0,
+   "balance": 110951.18
+  },
+  {
+   "date": "2027-09-29",
+   "description": "FUEL - SHELL COLES EXPRESS REF 692160",
+   "debit": 514.04,
+   "credit": 0.0,
+   "balance": 110437.14
+  },
+  {
+   "date": "2027-09-30",
+   "description": "REFUND - QANTAS",
+   "debit": 0.0,
+   "credit": 2025.85,
+   "balance": 112462.99
+  },
+  {
+   "date": "2027-10-01",
+   "description": "REFUND - QANTAS",
+   "debit": 0.0,
+   "credit": 2288.99,
+   "balance": 114751.98
+  },
+  {
+   "date": "2027-10-02",
+   "description": "SALARY RUN",
+   "debit": 853.4,
+   "credit": 0.0,
+   "balance": 113898.58
+  },
+  {
+   "date": "2027-10-04",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE REF 883995",
+   "debit": 0.0,
+   "credit": 1046.35,
+   "balance": 114944.93
+  },
+  {
+   "date": "2027-10-06",
+   "description": "REFUND - QANTAS REF 313587",
+   "debit": 0.0,
+   "credit": 409.62,
+   "balance": 115354.55
+  },
+  {
+   "date": "2027-10-08",
+   "description": "TRANSFER FROM CLIENT ACME PTY",
+   "debit": 0.0,
+   "credit": 878.1,
+   "balance": 116232.65
+  },
+  {
+   "date": "2027-10-09",
+   "description": "CARD PURCHASE OFFICEWORKS",
+   "debit": 463.63,
+   "credit": 0.0,
+   "balance": 115769.02
+  },
+  {
+   "date": "2027-10-10",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 1069.04,
+   "balance": 116838.06
+  },
+  {
+   "date": "2027-10-11",
+   "description": "REFUND - QANTAS",
+   "debit": 0.0,
+   "credit": 1691.01,
+   "balance": 118529.07
+  },
+  {
+   "date": "2027-10-13",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE REF 931997",
+   "debit": 0.0,
+   "credit": 762.57,
+   "balance": 119291.64
+  },
+  {
+   "date": "2027-10-13",
+   "description": "BANK FEE MONTHLY REF 967222",
+   "debit": 475.52,
+   "credit": 0.0,
+   "balance": 118816.12
+  },
+  {
+   "date": "2027-10-13",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 947437",
+   "debit": 642.94,
+   "credit": 0.0,
+   "balance": 118173.18
+  },
+  {
+   "date": "2027-10-15",
+   "description": "FUEL - SHELL COLES EXPRESS REF 652288",
+   "debit": 60.01,
+   "credit": 0.0,
+   "balance": 118113.17
+  },
+  {
+   "date": "2027-10-16",
+   "description": "BANK FEE MONTHLY",
+   "debit": 899.22,
+   "credit": 0.0,
+   "balance": 117213.95
+  },
+  {
+   "date": "2027-10-17",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION",
+   "debit": 644.18,
+   "credit": 0.0,
+   "balance": 116569.77
+  },
+  {
+   "date": "2027-10-18",
+   "description": "STRIPE PAYOUT REF 604429",
+   "debit": 0.0,
+   "credit": 1462.71,
+   "balance": 118032.48
+  },
+  {
+   "date": "2027-10-18",
+   "description": "SALARY RUN",
+   "debit": 234.24,
+   "credit": 0.0,
+   "balance": 117798.24
+  },
+  {
+   "date": "2027-10-18",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 525.93,
+   "credit": 0.0,
+   "balance": 117272.31
+  },
+  {
+   "date": "2027-10-19",
+   "description": "ELECTRICITY - ORIGIN ENERGY",
+   "debit": 507.21,
+   "credit": 0.0,
+   "balance": 116765.1
+  },
+  {
+   "date": "2027-10-19",
+   "description": "ATM WITHDRAWAL",
+   "debit": 292.08,
+   "credit": 0.0,
+   "balance": 116473.02
+  },
+  {
+   "date": "2027-10-19",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 163.81,
+   "credit": 0.0,
+   "balance": 116309.21
+  },
+  {
+   "date": "2027-10-20",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 395837",
+   "debit": 151.19,
+   "credit": 0.0,
+   "balance": 116158.02
+  },
+  {
+   "date": "2027-10-20",
+   "description": "AMAZON MARKETPLACE REF 295094",
+   "debit": 802.73,
+   "credit": 0.0,
+   "balance": 115355.29
+  },
+  {
+   "date": "2027-10-22",
+   "description": "SALARY RUN REF 958689",
+   "debit": 333.84,
+   "credit": 0.0,
+   "balance": 115021.45
+  },
+  {
+   "date": "2027-10-23",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 447.21,
+   "balance": 115468.66
+  },
+  {
+   "date": "2027-10-23",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 916269",
+   "debit": 727.44,
+   "credit": 0.0,
+   "balance": 114741.22
+  },
+  {
+   "date": "2027-10-23",
+   "description": "CARD PURCHASE OFFICEWORKS",
+   "debit": 730.88,
+   "credit": 0.0,
+   "balance": 114010.34
+  },
+  {
+   "date": "2027-10-24",
+   "description": "INTEREST PAID",
+   "debit": 0.0,
+   "credit": 1143.72,
+   "balance": 115154.06
+  },
+  {
+   "date": "2027-10-25",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 807.87,
+   "credit": 0.0,
+   "balance": 114346.19
+  },
+  {
+   "date": "2027-10-26",
+   "description": "AMAZON MARKETPLACE",
+   "debit": 38.12,
+   "credit": 0.0,
+   "balance": 114308.07
+  },
+  {
+   "date": "2027-10-27",
+   "description": "INTEREST PAID",
+   "debit": 0.0,
+   "credit": 1652.34,
+   "balance": 115960.41
+  },
+  {
+   "date": "2027-10-28",
+   "description": "SALARY RUN",
+   "debit": 291.18,
+   "credit": 0.0,
+   "balance": 115669.23
+  },
+  {
+   "date": "2027-10-29",
+   "description": "REFUND - QANTAS",
+   "debit": 0.0,
+   "credit": 2059.71,
+   "balance": 117728.94
+  },
+  {
+   "date": "2027-10-29",
+   "description": "REFUND - QANTAS REF 273104",
+   "debit": 0.0,
+   "credit": 1941.71,
+   "balance": 119670.65
+  },
+  {
+   "date": "2027-10-30",
+   "description": "ATM WITHDRAWAL REF 705071",
+   "debit": 173.91,
+   "credit": 0.0,
+   "balance": 119496.74
+  },
+  {
+   "date": "2027-10-30",
+   "description": "AMAZON MARKETPLACE",
+   "debit": 767.63,
+   "credit": 0.0,
+   "balance": 118729.11
+  },
+  {
+   "date": "2027-10-31",
+   "description": "BANK FEE MONTHLY REF 127698",
+   "debit": 256.1,
+   "credit": 0.0,
+   "balance": 118473.01
+  },
+  {
+   "date": "2027-11-02",
+   "description": "BANK FEE MONTHLY REF 403657",
+   "debit": 655.48,
+   "credit": 0.0,
+   "balance": 117817.53
+  },
+  {
+   "date": "2027-11-03",
+   "description": "REFUND - QANTAS",
+   "debit": 0.0,
+   "credit": 324.09,
+   "balance": 118141.62
+  },
+  {
+   "date": "2027-11-05",
+   "description": "AMAZON MARKETPLACE REF 735153",
+   "debit": 72.46,
+   "credit": 0.0,
+   "balance": 118069.16
+  },
+  {
+   "date": "2027-11-07",
+   "description": "INTEREST PAID REF 354426",
+   "debit": 0.0,
+   "credit": 1128.98,
+   "balance": 119198.14
+  },
+  {
+   "date": "2027-11-08",
+   "description": "SALARY RUN",
+   "debit": 75.47,
+   "credit": 0.0,
+   "balance": 119122.67
+  },
+  {
+   "date": "2027-11-10",
+   "description": "TRANSFER FROM CLIENT ACME PTY",
+   "debit": 0.0,
+   "credit": 1950.48,
+   "balance": 121073.15
+  },
+  {
+   "date": "2027-11-11",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION",
+   "debit": 330.99,
+   "credit": 0.0,
+   "balance": 120742.16
+  },
+  {
+   "date": "2027-11-12",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 449.35,
+   "balance": 121191.51
+  },
+  {
+   "date": "2027-11-13",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 593.16,
+   "credit": 0.0,
+   "balance": 120598.35
+  },
+  {
+   "date": "2027-11-14",
+   "description": "ELECTRICITY - ORIGIN ENERGY",
+   "debit": 269.37,
+   "credit": 0.0,
+   "balance": 120328.98
+  },
+  {
+   "date": "2027-11-14",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 458.05,
+   "credit": 0.0,
+   "balance": 119870.93
+  },
+  {
+   "date": "2027-11-16",
+   "description": "ATM WITHDRAWAL",
+   "debit": 667.98,
+   "credit": 0.0,
+   "balance": 119202.95
+  },
+  {
+   "date": "2027-11-17",
+   "description": "INTEREST PAID REF 397315",
+   "debit": 0.0,
+   "credit": 361.78,
+   "balance": 119564.73
+  },
+  {
+   "date": "2027-11-18",
+   "description": "TRANSFER FROM CLIENT ACME PTY REF 224280",
+   "debit": 0.0,
+   "credit": 1479.72,
+   "balance": 121044.45
+  },
+  {
+   "date": "2027-11-20",
+   "description": "CARD PURCHASE OFFICEWORKS",
+   "debit": 766.63,
+   "credit": 0.0,
+   "balance": 120277.82
+  },
+  {
+   "date": "2027-11-20",
+   "description": "FUEL - SHELL COLES EXPRESS REF 261812",
+   "debit": 194.09,
+   "credit": 0.0,
+   "balance": 120083.73
+  },
+  {
+   "date": "2027-11-21",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE REF 372460",
+   "debit": 0.0,
+   "credit": 921.72,
+   "balance": 121005.45
+  },
+  {
+   "date": "2027-11-21",
+   "description": "TRANSFER FROM CLIENT ACME PTY",
+   "debit": 0.0,
+   "credit": 2064.01,
+   "balance": 123069.46
+  },
+  {
+   "date": "2027-11-21",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 835694",
+   "debit": 736.82,
+   "credit": 0.0,
+   "balance": 122332.64
+  },
+  {
+   "date": "2027-11-22",
+   "description": "INTEREST PAID",
+   "debit": 0.0,
+   "credit": 238.24,
+   "balance": 122570.88
+  },
+  {
+   "date": "2027-11-23",
+   "description": "BANK FEE MONTHLY REF 699236",
+   "debit": 163.05,
+   "credit": 0.0,
+   "balance": 122407.83
+  },
+  {
+   "date": "2027-11-24",
+   "description": "AMAZON MARKETPLACE REF 713096",
+   "debit": 683.93,
+   "credit": 0.0,
+   "balance": 121723.9
+  },
+  {
+   "date": "2027-11-25",
+   "description": "BANK FEE MONTHLY REF 291858",
+   "debit": 554.35,
+   "credit": 0.0,
+   "balance": 121169.55
+  },
+  {
+   "date": "2027-11-27",
+   "description": "AMAZON MARKETPLACE REF 290433",
+   "debit": 494.42,
+   "credit": 0.0,
+   "balance": 120675.13
+  },
+  {
+   "date": "2027-11-28",
+   "description": "TRANSFER FROM CLIENT ACME PTY REF 986606",
+   "debit": 0.0,
+   "credit": 1199.93,
+   "balance": 121875.06
+  },
+  {
+   "date": "2027-11-28",
+   "description": "REFUND - QANTAS",
+   "debit": 0.0,
+   "credit": 2229.35,
+   "balance": 124104.41
+  },
+  {
+   "date": "2027-11-29",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 1812.94,
+   "balance": 125917.35
+  },
+  {
+   "date": "2027-11-30",
+   "description": "TRANSFER FROM CLIENT ACME PTY REF 264734",
+   "debit": 0.0,
+   "credit": 1328.46,
+   "balance": 127245.81
+  },
+  {
+   "date": "2027-12-01",
+   "description": "ELECTRICITY - ORIGIN ENERGY",
+   "debit": 840.82,
+   "credit": 0.0,
+   "balance": 126404.99
+  },
+  {
+   "date": "2027-12-03",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE REF 441485",
+   "debit": 0.0,
+   "credit": 465.39,
+   "balance": 126870.38
+  },
+  {
+   "date": "2027-12-04",
+   "description": "TRANSFER FROM CLIENT ACME PTY",
+   "debit": 0.0,
+   "credit": 2357.53,
+   "balance": 129227.91
+  },
+  {
+   "date": "2027-12-05",
+   "description": "ELECTRICITY - ORIGIN ENERGY",
+   "debit": 808.96,
+   "credit": 0.0,
+   "balance": 128418.95
+  },
+  {
+   "date": "2027-12-06",
+   "description": "CARD PURCHASE OFFICEWORKS",
+   "debit": 508.46,
+   "credit": 0.0,
+   "balance": 127910.49
+  },
+  {
+   "date": "2027-12-07",
+   "description": "INTEREST PAID",
+   "debit": 0.0,
+   "credit": 2459.54,
+   "balance": 130370.03
+  },
+  {
+   "date": "2027-12-07",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 626.47,
+   "balance": 130996.5
+  },
+  {
+   "date": "2027-12-08",
+   "description": "STRIPE PAYOUT",
+   "debit": 0.0,
+   "credit": 1558.61,
+   "balance": 132555.11
+  },
+  {
+   "date": "2027-12-08",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE REF 880212",
+   "debit": 0.0,
+   "credit": 400.52,
+   "balance": 132955.63
+  },
+  {
+   "date": "2027-12-09",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 538.43,
+   "credit": 0.0,
+   "balance": 132417.2
+  },
+  {
+   "date": "2027-12-11",
+   "description": "CARD PURCHASE OFFICEWORKS REF 472966",
+   "debit": 899.38,
+   "credit": 0.0,
+   "balance": 131517.82
+  },
+  {
+   "date": "2027-12-12",
+   "description": "SALARY RUN REF 912006",
+   "debit": 142.46,
+   "credit": 0.0,
+   "balance": 131375.36
+  },
+  {
+   "date": "2027-12-13",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 729.1,
+   "credit": 0.0,
+   "balance": 130646.26
+  },
+  {
+   "date": "2027-12-13",
+   "description": "CARD PURCHASE OFFICEWORKS",
+   "debit": 301.05,
+   "credit": 0.0,
+   "balance": 130345.21
+  },
+  {
+   "date": "2027-12-13",
+   "description": "SALARY RUN",
+   "debit": 99.06,
+   "credit": 0.0,
+   "balance": 130246.15
+  },
+  {
+   "date": "2027-12-14",
+   "description": "SALARY RUN",
+   "debit": 44.64,
+   "credit": 0.0,
+   "balance": 130201.51
+  },
+  {
+   "date": "2027-12-14",
+   "description": "CARD PURCHASE OFFICEWORKS REF 595574",
+   "debit": 670.51,
+   "credit": 0.0,
+   "balance": 129531.0
+  },
+  {
+   "date": "2027-12-15",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 195.01,
+   "credit": 0.0,
+   "balance": 129335.99
+  },
+  {
+   "date": "2027-12-17",
+   "description": "FUEL - SHELL COLES EXPRESS REF 288039",
+   "debit": 503.94,
+   "credit": 0.0,
+   "balance": 128832.05
+  },
+  {
+   "date": "2027-12-18",
+   "description": "SALARY RUN REF 904523",
+   "debit": 729.65,
+   "credit": 0.0,
+   "balance": 128102.4
+  },
+  {
+   "date": "2027-12-19",
+   "description": "SALARY RUN",
+   "debit": 307.84,
+   "credit": 0.0,
+   "balance": 127794.56
+  },
+  {
+   "date": "2027-12-21",
+   "description": "STRIPE PAYOUT REF 914086",
+   "debit": 0.0,
+   "credit": 1449.92,
+   "balance": 129244.48
+  },
+  {
+   "date": "2027-12-23",
+   "description": "CARD PURCHASE OFFICEWORKS REF 310669",
+   "debit": 199.42,
+   "credit": 0.0,
+   "balance": 129045.06
+  },
+  {
+   "date": "2027-12-24",
+   "description": "FUEL - SHELL COLES EXPRESS REF 455553",
+   "debit": 328.23,
+   "credit": 0.0,
+   "balance": 128716.83
+  },
+  {
+   "date": "2027-12-25",
+   "description": "TRANSFER FROM CLIENT ACME PTY",
+   "debit": 0.0,
+   "credit": 273.12,
+   "balance": 128989.95
+  },
+  {
+   "date": "2027-12-26",
+   "description": "BANK FEE MONTHLY REF 326677",
+   "debit": 789.84,
+   "credit": 0.0,
+   "balance": 128200.11
+  },
+  {
+   "date": "2027-12-27",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 836286",
+   "debit": 323.85,
+   "credit": 0.0,
+   "balance": 127876.26
+  },
+  {
+   "date": "2027-12-29",
+   "description": "ELECTRICITY - ORIGIN ENERGY",
+   "debit": 370.35,
+   "credit": 0.0,
+   "balance": 127505.91
+  },
+  {
+   "date": "2027-12-30",
+   "description": "AMAZON MARKETPLACE REF 119190",
+   "debit": 612.67,
+   "credit": 0.0,
+   "balance": 126893.24
+  },
+  {
+   "date": "2028-01-01",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION REF 460225",
+   "debit": 286.99,
+   "credit": 0.0,
+   "balance": 126606.25
+  },
+  {
+   "date": "2028-01-02",
+   "description": "REFUND - QANTAS",
+   "debit": 0.0,
+   "credit": 1408.6,
+   "balance": 128014.85
+  },
+  {
+   "date": "2028-01-04",
+   "description": "AMAZON MARKETPLACE REF 298198",
+   "debit": 657.99,
+   "credit": 0.0,
+   "balance": 127356.86
+  },
+  {
+   "date": "2028-01-04",
+   "description": "REFUND - QANTAS REF 475899",
+   "debit": 0.0,
+   "credit": 1391.02,
+   "balance": 128747.88
+  },
+  {
+   "date": "2028-01-05",
+   "description": "CARD PURCHASE OFFICEWORKS REF 102912",
+   "debit": 70.38,
+   "credit": 0.0,
+   "balance": 128677.5
+  },
+  {
+   "date": "2028-01-06",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE REF 512908",
+   "debit": 0.0,
+   "credit": 1396.38,
+   "balance": 130073.88
+  },
+  {
+   "date": "2028-01-07",
+   "description": "ATM WITHDRAWAL",
+   "debit": 656.54,
+   "credit": 0.0,
+   "balance": 129417.34
+  },
+  {
+   "date": "2028-01-08",
+   "description": "SALARY RUN REF 720687",
+   "debit": 728.92,
+   "credit": 0.0,
+   "balance": 128688.42
+  },
+  {
+   "date": "2028-01-08",
+   "description": "AMAZON MARKETPLACE",
+   "debit": 137.38,
+   "credit": 0.0,
+   "balance": 128551.04
+  },
+  {
+   "date": "2028-01-09",
+   "description": "STRIPE PAYOUT",
+   "debit": 0.0,
+   "credit": 654.73,
+   "balance": 129205.77
+  },
+  {
+   "date": "2028-01-09",
+   "description": "TRANSFER FROM CLIENT ACME PTY REF 711207",
+   "debit": 0.0,
+   "credit": 577.19,
+   "balance": 129782.96
+  },
+  {
+   "date": "2028-01-10",
+   "description": "REFUND - QANTAS REF 879542",
+   "debit": 0.0,
+   "credit": 963.59,
+   "balance": 130746.55
+  },
+  {
+   "date": "2028-01-12",
+   "description": "TRANSFER FROM CLIENT ACME PTY",
+   "debit": 0.0,
+   "credit": 1923.17,
+   "balance": 132669.72
+  },
+  {
+   "date": "2028-01-12",
+   "description": "ELECTRICITY - ORIGIN ENERGY",
+   "debit": 355.88,
+   "credit": 0.0,
+   "balance": 132313.84
+  },
+  {
+   "date": "2028-01-12",
+   "description": "TRANSFER FROM CLIENT ACME PTY",
+   "debit": 0.0,
+   "credit": 2340.83,
+   "balance": 134654.67
+  },
+  {
+   "date": "2028-01-14",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE REF 139404",
+   "debit": 0.0,
+   "credit": 1186.6,
+   "balance": 135841.27
+  },
+  {
+   "date": "2028-01-16",
+   "description": "INTEREST PAID",
+   "debit": 0.0,
+   "credit": 477.63,
+   "balance": 136318.9
+  },
+  {
+   "date": "2028-01-17",
+   "description": "INTEREST PAID",
+   "debit": 0.0,
+   "credit": 322.41,
+   "balance": 136641.31
+  },
+  {
+   "date": "2028-01-17",
+   "description": "INTEREST PAID",
+   "debit": 0.0,
+   "credit": 2293.55,
+   "balance": 138934.86
+  },
+  {
+   "date": "2028-01-18",
+   "description": "SALARY RUN",
+   "debit": 843.57,
+   "credit": 0.0,
+   "balance": 138091.29
+  },
+  {
+   "date": "2028-01-18",
+   "description": "TRANSFER FROM CLIENT ACME PTY REF 390768",
+   "debit": 0.0,
+   "credit": 1809.27,
+   "balance": 139900.56
+  },
+  {
+   "date": "2028-01-19",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 193143",
+   "debit": 752.15,
+   "credit": 0.0,
+   "balance": 139148.41
+  },
+  {
+   "date": "2028-01-20",
+   "description": "TRANSFER FROM CLIENT ACME PTY REF 152102",
+   "debit": 0.0,
+   "credit": 2276.15,
+   "balance": 141424.56
+  },
+  {
+   "date": "2028-01-22",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 617916",
+   "debit": 589.72,
+   "credit": 0.0,
+   "balance": 140834.84
+  },
+  {
+   "date": "2028-01-24",
+   "description": "BANK FEE MONTHLY REF 928157",
+   "debit": 675.94,
+   "credit": 0.0,
+   "balance": 140158.9
+  },
+  {
+   "date": "2028-01-24",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION",
+   "debit": 577.44,
+   "credit": 0.0,
+   "balance": 139581.46
+  },
+  {
+   "date": "2028-01-26",
+   "description": "STRIPE PAYOUT REF 191490",
+   "debit": 0.0,
+   "credit": 2006.63,
+   "balance": 141588.09
+  },
+  {
+   "date": "2028-01-27",
+   "description": "FUEL - SHELL COLES EXPRESS REF 139163",
+   "debit": 584.29,
+   "credit": 0.0,
+   "balance": 141003.8
+  },
+  {
+   "date": "2028-01-28",
+   "description": "INTEREST PAID",
+   "debit": 0.0,
+   "credit": 2442.76,
+   "balance": 143446.56
+  },
+  {
+   "date": "2028-01-28",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 1608.89,
+   "balance": 145055.45
+  },
+  {
+   "date": "2028-01-28",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION REF 458332",
+   "debit": 558.51,
+   "credit": 0.0,
+   "balance": 144496.94
+  },
+  {
+   "date": "2028-01-29",
+   "description": "CARD PURCHASE OFFICEWORKS REF 504699",
+   "debit": 145.3,
+   "credit": 0.0,
+   "balance": 144351.64
+  },
+  {
+   "date": "2028-01-31",
+   "description": "CARD PURCHASE OFFICEWORKS",
+   "debit": 481.57,
+   "credit": 0.0,
+   "balance": 143870.07
+  },
+  {
+   "date": "2028-02-02",
+   "description": "CARD PURCHASE OFFICEWORKS",
+   "debit": 685.35,
+   "credit": 0.0,
+   "balance": 143184.72
+  },
+  {
+   "date": "2028-02-02",
+   "description": "ATM WITHDRAWAL REF 630041",
+   "debit": 577.53,
+   "credit": 0.0,
+   "balance": 142607.19
+  },
+  {
+   "date": "2028-02-03",
+   "description": "CARD PURCHASE OFFICEWORKS REF 443391",
+   "debit": 746.56,
+   "credit": 0.0,
+   "balance": 141860.63
+  },
+  {
+   "date": "2028-02-04",
+   "description": "INTEREST PAID",
+   "debit": 0.0,
+   "credit": 1757.74,
+   "balance": 143618.37
+  },
+  {
+   "date": "2028-02-04",
+   "description": "ELECTRICITY - ORIGIN ENERGY",
+   "debit": 236.56,
+   "credit": 0.0,
+   "balance": 143381.81
+  },
+  {
+   "date": "2028-02-04",
+   "description": "TRANSFER FROM CLIENT ACME PTY",
+   "debit": 0.0,
+   "credit": 1276.69,
+   "balance": 144658.5
+  },
+  {
+   "date": "2028-02-05",
+   "description": "ELECTRICITY - ORIGIN ENERGY",
+   "debit": 751.89,
+   "credit": 0.0,
+   "balance": 143906.61
+  },
+  {
+   "date": "2028-02-06",
+   "description": "SALARY RUN REF 395049",
+   "debit": 545.65,
+   "credit": 0.0,
+   "balance": 143360.96
+  },
+  {
+   "date": "2028-02-06",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION",
+   "debit": 571.11,
+   "credit": 0.0,
+   "balance": 142789.85
+  },
+  {
+   "date": "2028-02-07",
+   "description": "REFUND - QANTAS",
+   "debit": 0.0,
+   "credit": 230.89,
+   "balance": 143020.74
+  },
+  {
+   "date": "2028-02-09",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 623.02,
+   "credit": 0.0,
+   "balance": 142397.72
+  },
+  {
+   "date": "2028-02-11",
+   "description": "INTEREST PAID",
+   "debit": 0.0,
+   "credit": 195.6,
+   "balance": 142593.32
+  },
+  {
+   "date": "2028-02-12",
+   "description": "REFUND - QANTAS",
+   "debit": 0.0,
+   "credit": 1972.78,
+   "balance": 144566.1
+  },
+  {
+   "date": "2028-02-13",
+   "description": "BANK FEE MONTHLY REF 633241",
+   "debit": 406.63,
+   "credit": 0.0,
+   "balance": 144159.47
+  },
+  {
+   "date": "2028-02-14",
+   "description": "BANK FEE MONTHLY REF 825413",
+   "debit": 509.39,
+   "credit": 0.0,
+   "balance": 143650.08
+  },
+  {
+   "date": "2028-02-15",
+   "description": "BANK FEE MONTHLY",
+   "debit": 506.38,
+   "credit": 0.0,
+   "balance": 143143.7
+  },
+  {
+   "date": "2028-02-16",
+   "description": "TRANSFER FROM CLIENT ACME PTY",
+   "debit": 0.0,
+   "credit": 469.95,
+   "balance": 143613.65
+  },
+  {
+   "date": "2028-02-16",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION REF 910496",
+   "debit": 648.55,
+   "credit": 0.0,
+   "balance": 142965.1
+  },
+  {
+   "date": "2028-02-17",
+   "description": "AMAZON MARKETPLACE",
+   "debit": 882.54,
+   "credit": 0.0,
+   "balance": 142082.56
+  },
+  {
+   "date": "2028-02-18",
+   "description": "ELECTRICITY - ORIGIN ENERGY REF 841487",
+   "debit": 240.75,
+   "credit": 0.0,
+   "balance": 141841.81
+  },
+  {
+   "date": "2028-02-20",
+   "description": "STRIPE PAYOUT REF 911552",
+   "debit": 0.0,
+   "credit": 1747.27,
+   "balance": 143589.08
+  },
+  {
+   "date": "2028-02-20",
+   "description": "CARD PURCHASE OFFICEWORKS",
+   "debit": 38.91,
+   "credit": 0.0,
+   "balance": 143550.17
+  },
+  {
+   "date": "2028-02-22",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION REF 688256",
+   "debit": 480.92,
+   "credit": 0.0,
+   "balance": 143069.25
+  },
+  {
+   "date": "2028-02-24",
+   "description": "STRIPE PAYOUT",
+   "debit": 0.0,
+   "credit": 808.64,
+   "balance": 143877.89
+  },
+  {
+   "date": "2028-02-25",
+   "description": "REFUND - QANTAS REF 916734",
+   "debit": 0.0,
+   "credit": 765.25,
+   "balance": 144643.14
+  },
+  {
+   "date": "2028-02-27",
+   "description": "ATM WITHDRAWAL REF 798308",
+   "debit": 390.58,
+   "credit": 0.0,
+   "balance": 144252.56
+  }
+ ]
+}

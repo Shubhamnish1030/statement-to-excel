@@ -19,3 +19,14 @@ def test_misread_amount_is_flagged_once():
 def test_wrong_closing_balance():
     _, _, ok = check(st([(10, 0, 90)], 95))
     assert not ok
+
+
+def test_long_pdf_is_split_into_chunks(tmp_path):
+    import pymupdf
+    import statement2excel as s2e
+    doc = pymupdf.open()
+    for _ in range(10): doc.new_page()
+    pdf = tmp_path / "long.pdf"; doc.save(pdf)
+    chunks = list(s2e._pdf_chunks(pdf))
+    assert [(a, b) for a, b, _ in chunks] == [(0, 4), (4, 8), (8, 10)]
+    assert sum(pymupdf.open(stream=d).page_count for _, _, d in chunks) == 10

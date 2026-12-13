@@ -5,14 +5,18 @@ import streamlit as st
 from statement2excel import extract, check, write_xlsx
 
 st.set_page_config(page_title="Statement to Excel", layout="wide")
-st.title("Bank statement PDF → Excel")
+st.title("Bank statement PDF or photo → Excel")
 st.caption("Every row is re-added: opening balance + credits − debits must equal the printed balance. Rows that don't add up are flagged red.")
-f = st.file_uploader("Bank statement (PDF)", type="pdf")
-if f:
+files = st.file_uploader("Bank statement: one PDF, or photos of each page (in order)",
+                         type=["pdf", "jpg", "jpeg", "png", "webp"], accept_multiple_files=True)
+if files:
     with tempfile.TemporaryDirectory() as d:
-        pdf = Path(d) / f.name; pdf.write_bytes(f.getvalue())
+        paths = []
+        for i, f in enumerate(files):
+            p = Path(d) / f"{i:03d}_{Path(f.name).name}"; p.write_bytes(f.getvalue()); paths.append(p)
+        pdf = paths[0]
         with st.spinner("Reading statement..."):
-            stmt, _ = extract(pdf)
+            stmt, _ = extract(*paths)
         flags, running, closing_ok = check(stmt)
         out = pdf.with_suffix(".xlsx")
         bad = write_xlsx(stmt, flags, running, closing_ok, out)

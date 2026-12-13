@@ -4,6 +4,9 @@ Usage:
     export ANTHROPIC_API_KEY=$(cat ~/.anthropic_key)
     python statement2excel.py samples/messy_au.pdf            # writes samples/messy_au.xlsx
     python statement2excel.py in.pdf -o out.xlsx
+    python statement2excel.py page1.jpg page2.jpg -o out.xlsx # phone photos, one per page, in order
+
+Long PDFs are split into chunks of PAGES_PER_CALL pages that are read in parallel and joined.
 
 How it works:
   1. Claude reads the PDF and returns every transaction as structured data (validated schema).
@@ -13,16 +16,23 @@ How it works:
 """
 import argparse
 import base64
+import io
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Optional
 
 import anthropic
+import pymupdf
+from PIL import Image, ImageOps
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill
 from pydantic import BaseModel, Field
 
 MODEL = "claude-opus-5-5"
+PAGES_PER_CALL = 4          # ~45 rows a page, so a chunk stays well under the output limit
+IMAGE_TYPES = {".jpg", ".jpeg", ".png", ".webp"}
+MAX_IMAGE_SIDE = 2000       # phone photos are shrunk to this; plenty for reading text
 
 
 class Transaction(BaseModel):
@@ -54,9 +64,26 @@ Rules:
 - Copy numbers exactly as printed. Do not fix or recompute anything."""
 
 
-def extract(pdf_path: Path) -> tuple[Statement, tuple[int, int]]:
-    client = anthropic.Anthropic()
-    data = base64.standard_b64encode(pdf_path.read_bytes()).decode()
+CHUNK_NOTE = """This is part {i} of {n} of one long statement (pages {a}-{b}).
+Extract only the transactions on these pages. Use the balance brought forward at the top of these
+pages (or the balance just before the first row) as opening_balance, and the last balance on these
+pages as closing_balance."""
+
+
+def _pdf_block(data: bytes):
+    return {"type": "document", "source": {"type": "base64", "media_type": "application/pdf",
+                                           "data": base64.standard_b64encode(data).decode()}}
+
+
+def _image_block(path: Path):
+    img = ImageOps.exif_transpose(Image.open(path)).convert("RGB")  # respect phone rotation
+    img.thumbnail((MAX_IMAGE_SIDE, MAX_IMAGE_SIDE))
+    buf = io.BytesIO(); img.save(buf, "JPEG", quality=90)
+    return {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg",
+                                        "data": base64.standard_b64encode(buf.getvalue()).decode()}}
+
+
+def _call(client, blocks, prompt) -> tuple[Statement, tuple[int, int]]:
     resp = client.beta.messages.parse(
         model=MODEL,
         max_tokens=16000,
@@ -64,16 +91,47 @@ def extract(pdf_path: Path) -> tuple[Statement, tuple[int, int]]:
         fallbacks="default",  # if a safety classifier wrongly declines, retry on a fallback model
         output_config={"effort": "high"},
         output_format=Statement,
-        messages=[{"role": "user", "content": [
-            {"type": "document", "source": {"type": "base64", "media_type": "application/pdf", "data": data}},
-            {"type": "text", "text": PROMPT},
-        ]}],
+        messages=[{"role": "user", "content": [*blocks, {"type": "text", "text": prompt}]}],
     )
     if resp.stop_reason == "refusal":
         sys.exit("The model declined to read this document.")
     if resp.stop_reason == "max_tokens":
-        sys.exit("Statement too long for one pass (output cut off). Split the PDF and retry.")
+        sys.exit("Output cut off. Lower PAGES_PER_CALL and retry.")
     return resp.parsed_output, (resp.usage.input_tokens, resp.usage.output_tokens)
+
+
+def _pdf_chunks(pdf_path: Path):
+    doc = pymupdf.open(pdf_path)
+    if doc.page_count <= PAGES_PER_CALL:
+        yield 0, doc.page_count, pdf_path.read_bytes()
+        return
+    for a in range(0, doc.page_count, PAGES_PER_CALL):
+        b = min(a + PAGES_PER_CALL, doc.page_count)
+        part = pymupdf.open(); part.insert_pdf(doc, from_page=a, to_page=b - 1)
+        yield a, b, part.tobytes()
+
+
+def extract(*paths: Path) -> tuple[Statement, tuple[int, int]]:
+    """Read one PDF, or one or more page images (in page order), into a Statement."""
+    client = anthropic.Anthropic()
+    if all(p.suffix.lower() in IMAGE_TYPES for p in paths):
+        return _call(client, [_image_block(p) for p in paths], PROMPT)
+    if len(paths) != 1 or paths[0].suffix.lower() != ".pdf":
+        sys.exit("Give one PDF, or one or more images (jpg/png/webp).")
+    chunks = list(_pdf_chunks(paths[0]))
+    if len(chunks) == 1:
+        return _call(client, [_pdf_block(chunks[0][2])], PROMPT)
+    n = len(chunks)
+    jobs = [([_pdf_block(d)], PROMPT + "\n\n" + CHUNK_NOTE.format(i=i + 1, n=n, a=a + 1, b=b))
+            for i, (a, b, d) in enumerate(chunks)]
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        parts = list(pool.map(lambda j: _call(client, *j), jobs))
+    first, last = parts[0][0], parts[-1][0]
+    merged = first.model_copy(update={
+        "closing_balance": last.closing_balance,
+        "transactions": [t for st, _ in parts for t in st.transactions]})
+    # the arithmetic check runs over the joined rows, so a row lost or doubled at a seam shows up red
+    return merged, (sum(u[0] for _, u in parts), sum(u[1] for _, u in parts))
 
 
 def check(st: Statement):
@@ -130,11 +188,11 @@ def write_xlsx(st: Statement, flags, running, closing_ok, out: Path):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("pdf", type=Path)
+    ap.add_argument("files", type=Path, nargs="+", help="one PDF, or page images in order")
     ap.add_argument("-o", "--out", type=Path)
     a = ap.parse_args()
-    out = a.out or a.pdf.with_suffix(".xlsx")
-    st, (i, o) = extract(a.pdf)
+    out = a.out or a.files[0].with_suffix(".xlsx")
+    st, (i, o) = extract(*a.files)
     flags, running, closing_ok = check(st)
     bad = write_xlsx(st, flags, running, closing_ok, out)
     print(f"{len(st.transactions)} transactions -> {out}")

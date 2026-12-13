@@ -1,0 +1,216 @@
+{
+ "opening_balance": 2310.55,
+ "closing_balance": 5714.93,
+ "transactions": [
+  {
+   "date": "2026-09-01",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION",
+   "debit": 80.96,
+   "credit": 0.0,
+   "balance": 2229.59
+  },
+  {
+   "date": "2026-09-02",
+   "description": "SALARY RUN",
+   "debit": 547.32,
+   "credit": 0.0,
+   "balance": 1682.27
+  },
+  {
+   "date": "2026-09-03",
+   "description": "BANK FEE MONTHLY",
+   "debit": 576.43,
+   "credit": 0.0,
+   "balance": 1105.84
+  },
+  {
+   "date": "2026-09-04",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 2339.6,
+   "balance": 3445.44
+  },
+  {
+   "date": "2026-09-04",
+   "description": "CARD PURCHASE OFFICEWORKS",
+   "debit": 330.79,
+   "credit": 0.0,
+   "balance": 3114.65
+  },
+  {
+   "date": "2026-09-06",
+   "description": "BANK FEE MONTHLY",
+   "debit": 803.15,
+   "credit": 0.0,
+   "balance": 2311.5
+  },
+  {
+   "date": "2026-09-07",
+   "description": "ATM WITHDRAWAL REF 282021",
+   "debit": 211.39,
+   "credit": 0.0,
+   "balance": 2100.11
+  },
+  {
+   "date": "2026-09-08",
+   "description": "INVOICE 1043 PAID - BLUEGUM CAFE",
+   "debit": 0.0,
+   "credit": 1278.01,
+   "balance": 3378.12
+  },
+  {
+   "date": "2026-09-09",
+   "description": "AMAZON MARKETPLACE",
+   "debit": 718.1,
+   "credit": 0.0,
+   "balance": 2660.02
+  },
+  {
+   "date": "2026-09-10",
+   "description": "REFUND - QANTAS REF 567422",
+   "debit": 0.0,
+   "credit": 1485.75,
+   "balance": 4145.77
+  },
+  {
+   "date": "2026-09-11",
+   "description": "REFUND - QANTAS",
+   "debit": 0.0,
+   "credit": 1002.66,
+   "balance": 5148.43
+  },
+  {
+   "date": "2026-09-12",
+   "description": "AMAZON MARKETPLACE REF 640427",
+   "debit": 254.8,
+   "credit": 0.0,
+   "balance": 4893.63
+  },
+  {
+   "date": "2026-09-13",
+   "description": "FUEL - SHELL COLES EXPRESS",
+   "debit": 795.15,
+   "credit": 0.0,
+   "balance": 4098.48
+  },
+  {
+   "date": "2026-09-15",
+   "description": "STRIPE PAYOUT",
+   "debit": 0.0,
+   "credit": 1421.42,
+   "balance": 5519.9
+  },
+  {
+   "date": "2026-09-17",
+   "description": "AMAZON MARKETPLACE",
+   "debit": 594.7,
+   "credit": 0.0,
+   "balance": 4925.2
+  },
+  {
+   "date": "2026-09-18",
+   "description": "ELECTRICITY - ORIGIN ENERGY",
+   "debit": 244.98,
+   "credit": 0.0,
+   "balance": 4680.22
+  },
+  {
+   "date": "2026-09-19",
+   "description": "SALARY RUN",
+   "debit": 861.84,
+   "credit": 0.0,
+   "balance": 3818.38
+  },
+  {
+   "date": "2026-09-21",
+   "description": "SALARY RUN REF 484406",
+   "debit": 659.18,
+   "credit": 0.0,
+   "balance": 3159.2
+  },
+  {
+   "date": "2026-09-21",
+   "description": "REFUND - QANTAS",
+   "debit": 0.0,
+   "credit": 2051.9,
+   "balance": 5211.1
+  },
+  {
+   "date": "2026-09-22",
+   "description": "INTEREST PAID",
+   "debit": 0.0,
+   "credit": 269.86,
+   "balance": 5480.96
+  },
+  {
+   "date": "2026-09-22",
+   "description": "SALARY RUN",
+   "debit": 534.57,
+   "credit": 0.0,
+   "balance": 4946.39
+  },
+  {
+   "date": "2026-09-22",
+   "description": "REFUND - QANTAS",
+   "debit": 0.0,
+   "credit": 1308.29,
+   "balance": 6254.68
+  },
+  {
+   "date": "2026-09-23",
+   "description": "ATM WITHDRAWAL REF 851788",
+   "debit": 849.5,
+   "credit": 0.0,
+   "balance": 5405.18
+  },
+  {
+   "date": "2026-09-23",
+   "description": "CARD PURCHASE OFFICEWORKS REF 805445",
+   "debit": 329.31,
+   "credit": 0.0,
+   "balance": 5075.87
+  },
+  {
+   "date": "2026-09-23",
+   "description": "DIRECT DEBIT XERO SUBSCRIPTION REF 142860",
+   "debit": 108.12,
+   "credit": 0.0,
+   "balance": 4967.75
+  },
+  {
+   "date": "2026-09-23",
+   "description": "STRIPE PAYOUT",
+   "debit": 0.0,
+   "credit": 642.95,
+   "balance": 5610.7
+  },
+  {
+   "date": "2026-09-24",
+   "description": "INTEREST PAID",
+   "debit": 0.0,
+   "credit": 463.43,
+   "balance": 6074.13
+  },
+  {
+   "date": "2026-09-26",
+   "description": "ELECTRICITY - ORIGIN ENERGY",
+   "debit": 43.63,
+   "credit": 0.0,
+   "balance": 6030.5
+  },
+  {
+   "date": "2026-09-27",
+   "description": "CARD PURCHASE OFFICEWORKS",
+   "debit": 8.76,
+   "credit": 0.0,
+   "balance": 6021.74
+  },
+  {
+   "date": "2026-09-27",
+   "description": "SALARY RUN REF 570447",
+   "debit": 306.81,
+   "credit": 0.0,
+   "balance": 5714.93
+  }
+ ]
+}
