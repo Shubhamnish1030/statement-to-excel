@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bank Statement PDF to Excel Converter: every row checked | ₹99</title>
+<meta name="description" content="Convert any bank statement PDF (SBI, HDFC, ICICI, Axis, Kotak and more, including password-protected PDFs) to Excel. Every row's balance is re-checked, so mistakes are flagged red. ₹99 per statement.">
+<link rel="canonical" href="{{BASE_URL}}/">
+<style>
+  :root { --ink:#15181d; --muted:#5d6472; --line:#e3e6eb; --accent:#0b6e4f; --accent-2:#e8f4ef; --bg:#f7f8fa; --red:#b42318; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); line-height:1.55; }
+  header, main, footer { max-width:820px; margin:0 auto; padding:0 20px; }
+  header { padding-top:18px; font-weight:700; color:var(--accent); }
+  h1 { font-size:2.1rem; line-height:1.18; margin:28px 0 10px; }
+  .sub { color:var(--muted); font-size:1.1rem; margin:0 0 24px; max-width:640px; }
+  .tool { background:#fff; border:1px solid var(--line); border-radius:14px; padding:24px; box-shadow:0 1px 2px rgba(0,0,0,.04); }
+  .drop { display:block; border:2px dashed #c5cbd3; border-radius:12px; padding:34px 16px; text-align:center; cursor:pointer; transition:.15s; }
+  .drop:hover, .drop.over { border-color:var(--accent); background:var(--accent-2); }
+  .drop b { display:block; font-size:1.1rem; margin-bottom:4px; }
+  .drop span { color:var(--muted); font-size:.95rem; }
+  input[type=file] { display:none; }
+  .pw { margin-top:14px; display:none; }
+  .pw input { width:100%; padding:11px 12px; border:1px solid var(--line); border-radius:8px; font-size:1rem; }
+  button { width:100%; margin-top:14px; padding:14px; border:0; border-radius:10px; background:var(--accent); color:#fff; font-size:1.05rem; font-weight:600; cursor:pointer; }
+  button:disabled { background:#9fb5ad; cursor:wait; }
+  .msg { margin-top:14px; font-size:.97rem; min-height:1.2em; }
+  .msg.err { color:var(--red); }
+  .result { display:none; margin-top:16px; padding:16px; border-radius:10px; background:var(--accent-2); }
+  .result a { display:inline-block; margin-top:8px; font-weight:600; color:var(--accent); }
+  .spinner { display:inline-block; width:14px; height:14px; border:2px solid #c5cbd3; border-top-color:var(--accent); border-radius:50%; animation:s 0.8s linear infinite; vertical-align:-2px; margin-right:6px; }
+  @keyframes s { to { transform:rotate(360deg); } }
+  .trust { display:flex; gap:18px; flex-wrap:wrap; color:var(--muted); font-size:.9rem; margin-top:14px; }
+  section { margin:44px 0; }
+  h2 { font-size:1.35rem; margin:0 0 12px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px; }
+  .card h3 { margin:0 0 6px; font-size:1.02rem; }
+  .card p { margin:0; color:var(--muted); font-size:.95rem; }
+  table { width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--line); border-radius:10px; overflow:hidden; font-size:.92rem; }
+  td:first-child { white-space:nowrap; }
+  th, td { padding:8px 10px; border-bottom:1px solid var(--line); text-align:left; }
+  th { background:#f1f3f6; }
+  tr.bad td { background:#fde7e6; }
+  details { background:#fff; border:1px solid var(--line); border-radius:10px; padding:12px 16px; margin:8px 0; }
+  summary { font-weight:600; cursor:pointer; }
+  footer { color:var(--muted); font-size:.88rem; padding:30px 20px 40px; border-top:1px solid var(--line); margin-top:50px; }
+  footer a { color:var(--muted); margin-right:14px; }
+</style>
+</head>
+<body>
+<header>StatementToExcel</header>
+<main>
+  <h1>Bank statement PDF to Excel, with every row double-checked</h1>
+  <p class="sub">Upload your statement, pay ₹99, and download a clean Excel file. We re-add every transaction against the printed balance, so if anything was misread you see it in red instead of finding it at year-end.</p>
+
+  <div class="tool" id="tool">
+    <label class="drop" id="drop">
+      <input type="file" id="file" accept="application/pdf,.pdf">
+      <b id="dropTitle">Choose your bank statement PDF</b>
+      <span id="dropSub">or drag it here · up to 40 pages · 15 MB</span>
+    </label>
+    <div class="pw" id="pwBox">
+      <input type="password" id="pw" placeholder="PDF password (often your DOB or part of your name / account no.)" autocomplete="off">
+    </div>
+    <button id="go" disabled>Convert to Excel · ₹99</button>
+    <div class="msg" id="msg"></div>
+    <div class="result" id="result"></div>
+    <div class="trust">
+      <span>🔒 Files deleted within 30 minutes</span>
+      <span>↩︎ Automatic refund if we can't read it</span>
+      <span>💳 UPI, cards, netbanking via Razorpay</span>
+    </div>
+  </div>
+
+  <section>
+    <h2>Why not just copy-paste or use a free converter?</h2>
+    <div class="grid">
+      <div class="card"><h3>Free converters break the columns</h3><p>They copy text, not transactions. Wrapped descriptions split into two rows and debit/credit end up in the wrong column.</p></div>
+      <div class="card"><h3>AI chatbots can silently misread numbers</h3><p>One wrong digit in 300 rows and nothing tells you. We don't trust the AI alone.</p></div>
+      <div class="card"><h3>We check the maths on every row</h3><p>Opening balance + credits − debits must equal the balance printed on each line. Any row that doesn't add up turns red.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What you get</h2>
+    <table>
+      <tr><th>Date</th><th>Description</th><th>Debit</th><th>Credit</th><th>Balance</th><th>Check</th></tr>
+      <tr><td>2026-11-02</td><td>UPI/ZOMATO/4471029381</td><td>412.00</td><td></td><td>48,213.50</td><td>OK</td></tr>
+      <tr><td>2026-11-03</td><td>NEFT CR-ACME TECHNOLOGIES PVT LTD SALARY NOV</td><td></td><td>62,500.00</td><td>1,10,713.50</td><td>OK</td></tr>
+      <tr class="bad"><td>2026-11-05</td><td>ATM WDL 0815 JAMSHEDPUR</td><td>5,000.00</td><td></td><td>1,05,173.50</td><td>expected 1,05,713.50</td></tr>
+    </table>
+    <p style="color:var(--muted);font-size:.92rem">Plus a Summary sheet: bank, period, total debits and credits, printed vs recomputed closing balance, and how many rows need a look.</p>
+  </section>
+
+  <section>
+    <h2>Who uses it</h2>
+    <div class="grid">
+      <div class="card"><h3>CA firms and articleship students</h3><p>Client statements into Excel for Tally entries, audits and ITR, without hours of typing.</p></div>
+      <div class="card"><h3>Loan and visa applications</h3><p>Banks and embassies want 6-12 months of transactions summarised. Get it into a spreadsheet in a minute.</p></div>
+      <div class="card"><h3>Small businesses and freelancers</h3><p>Reconcile payments, track GST-relevant expenses, and see where money went.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Pricing</h2>
+    <div class="grid">
+      <div class="card"><h3>₹99</h3><p>Statements up to 10 pages</p></div>
+      <div class="card"><h3>₹199</h3><p>11 to 40 pages</p></div>
+    </div>
+    <p style="color:var(--muted);font-size:.92rem">One-time payment per statement. No signup and no subscription. If we can't read your statement, the payment is refunded automatically.</p>
+  </section>
+
+  <section>
+    <h2>Questions</h2>
+    <details><summary>Which banks work?</summary><p>Any bank that issues a PDF statement with dates, amounts and a running balance: SBI, HDFC, ICICI, Axis, Kotak, PNB, Bank of Baroda, Canara, IDFC First, Yes Bank, IndusInd, AU and others, plus foreign banks. Text PDFs and scanned PDFs both work.</p></details>
+    <details><summary>My PDF is password-protected.</summary><p>Choose the file and a password box appears. The password is used once to open the file and is never stored.</p></details>
+    <details><summary>Is my data safe?</summary><p>Your file is processed in memory, sent over an encrypted connection to our AI provider (Anthropic) to read the transactions, and deleted from our server within 30 minutes. Anthropic does not use API data to train its models. We have no accounts and keep no copies. See the <a href="/privacy">privacy policy</a>.</p></details>
+    <details><summary>What if some rows are red?</summary><p>Red means the printed balance doesn't match the maths for that row. Usually it's one misread digit; compare that row with your PDF. If most rows are wrong, email us and we'll refund you.</p></details>
+    <details><summary>Can I import it into Tally?</summary><p>You get a standard .xlsx with Date, Description, Debit, Credit and Balance columns, which works with Excel-to-Tally import utilities and bank reconciliation.</p></details>
+  </section>
+</main>
+<footer>
+  <a href="/terms">Terms</a><a href="/privacy">Privacy</a><a href="/refunds">Refunds &amp; delivery</a><a href="/contact">Contact</a>
+  <p>Not affiliated with any bank. Bank names are used only to describe compatibility.</p>
+</footer>
+
+<script src="https://checkout.razorpay.com/v1/checkout.js" defer></script>
+<script>
+const $ = id => document.getElementById(id);
+let file = null, token = null;
+
+function setMsg(t, err) { $('msg').innerHTML = t; $('msg').className = 'msg' + (err ? ' err' : ''); }
+function busy(on, label) { $('go').disabled = on; if (label) $('go').textContent = label; }
+
+async function api(path, opts) {
+  const r = await fetch(path, opts);
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) { const e = new Error(j.detail || 'Something went wrong. Please try again.'); e.status = r.status; throw e; }
+  return j;
+}
+
+function pick(f) {
+  if (!f) return;
+  if (!/\.pdf$/i.test(f.name)) { setMsg('Please choose a PDF file.', true); return; }
+  file = f; token = null;
+  $('dropTitle').textContent = f.name;
+  $('dropSub').textContent = (f.size / 1024 / 1024).toFixed(1) + ' MB · click to change';
+  $('pwBox').style.display = 'none'; $('pw').value = '';
+  $('result').style.display = 'none';
+  setMsg(''); busy(false, 'Convert to Excel');
+  quote();
+}
+
+$('file').addEventListener('change', e => pick(e.target.files[0]));
+const drop = $('drop');
+['dragover','dragenter'].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.add('over'); }));
+['dragleave','drop'].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.remove('over'); }));
+drop.addEventListener('drop', e => pick(e.dataTransfer.files[0]));
+
+async function quote() {
+  const fd = new FormData(); fd.append('file', file); fd.append('password', $('pw').value);
+  busy(true, 'Checking file…');
+  try {
+    const q = await api('/api/quote', { method: 'POST', body: fd });
+    token = q.token;
+    busy(false, `Pay ₹${q.amount / 100} & convert (${q.pages} page${q.pages > 1 ? 's' : ''})`);
+    setMsg('');
+  } catch (e) {
+    if (e.status === 401) { $('pwBox').style.display = 'block'; $('pw').focus(); busy(false, 'Unlock PDF'); }
+    else busy(true, 'Convert to Excel');
+    setMsg(e.message, true);
+  }
+}
+
+$('pw').addEventListener('keydown', e => { if (e.key === 'Enter') $('go').click(); });
+
+$('go').addEventListener('click', async () => {
+  if (!file) return;
+  if (!token) return quote();
+  busy(true, 'Opening payment…');
+  try {
+    const o = await api('/api/order', { method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({ token }) });
+    if (o.dev) return convert({});
+    const rzp = new Razorpay({
+      key: o.key_id, order_id: o.order_id, amount: o.amount, currency: 'INR',
+      name: 'StatementToExcel', description: 'Bank statement to Excel',
+      theme: { color: '#0b6e4f' },
+      handler: resp => convert(resp),
+      modal: { ondismiss: () => { busy(false, 'Pay & convert'); setMsg('Payment cancelled. You have not been charged.'); } },
+    });
+    rzp.on('payment.failed', r => setMsg('Payment failed: ' + (r.error && r.error.description || 'please try again') + '. You have not been charged.', true));
+    rzp.open();
+  } catch (e) { busy(false, 'Pay & convert'); setMsg(e.message, true); }
+});
+
+async function convert(resp) {
+  busy(true, 'Converting…');
+  setMsg('<span class="spinner"></span>Payment received. Reading your statement, usually 20–90 seconds. Please keep this tab open.');
+  try {
+    const s = await api('/api/convert', { method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({ token, ...resp }) });
+    const ok = s.flagged === 0 && s.closing_ok;
+    $('result').innerHTML = `<b>${s.transactions} transactions extracted</b>${s.bank ? ' · ' + s.bank : ''}${s.period ? ' · ' + s.period : ''}<br>` +
+      (ok ? '✅ Every row reconciles with the printed balance.' : `⚠️ ${s.flagged} row(s) are highlighted red: compare them with your PDF.`) +
+      `<br><a href="/api/download/${token}" download>⬇ Download Excel</a><br><small>The download link works for 30 minutes.</small>`;
+    $('result').style.display = 'block';
+    setMsg(''); busy(true, 'Done');
+    location.href = `/api/download/${token}`;
+  } catch (e) { setMsg(e.message, true); busy(true, 'Convert to Excel'); }
+}
+</script>
+</body>
+</html>
